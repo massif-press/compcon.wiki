@@ -6,7 +6,7 @@ Nope! As of June 1st, 2021 cloud accounts are free to create.
 We're following the free/paid demarcation of the LANCER corebook, so NPC data is only available to owners of the paid version of the book. 
 
 To get the data file that contains the NPC classes:
-1. Purchase the Lancer Core Rulebook from the itch.io storefront: https://massif-press.itch.io/corebook-pdf. 
+1. Purchase the [Lancer Core Rulebook](https://massif-press.itch.io/corebook-pdf) from the itch.io storefront.
     - If you already own the book and are logged in to the associated Itch account, you should see a "Download" button at the top of the page that will take you to the downloads page for the book. 
 2. Download the `.lcp` file "LANCER NPC data for COMP/CON".
 3. Navigate to compcon.app and **load the NPC data into the app through the Content Manager in the main menu.**
@@ -59,7 +59,7 @@ Not currently, though they are planned to be incorporated in a future NPC update
 # How can I make my own homebrew content package?
 ### I have a question about making .lcps!/My .lcp isn't working!
 The structure section is WIP, but here's a wiki article on it: https://github.com/massif-press/compcon/wiki/Homebrew-Content-Packs
-If you want to make something that isn't documented yet, you can look at the structure in the lancer-data repo (the data for the base game): https://github.com/massif-press/lancer-data/tree/master/lib
+If you want to make something that isn't documented yet, you can look at the structure in the [lancer-data repo](https://github.com/massif-press/lancer-data/tree/master/lib) (the data for the base game).
 
 ### I have a question about homebrew!
 Please make sure that it's not answered by the wiki article linked above - if it isn't, ask on PilotNET's \#compcon-homebrew channel. 
@@ -79,5 +79,5 @@ You can take a backup of all of your Comp/Con data by using the "Export All Comp
 We're currently working on more help resources for COMP/CON, especially for new players and GMs. In the meantime, please stop by [the unofficial LANCER discord](https://discord.gg/rwcpzsU) (and specifically the #comp-con channel) if you have a question or comment for the developers.
 ## I found something wrong! Or there's something I'd like to see added.
 There are links to the bug report and feature suggestion forms in CompCon's Menu -> Help.
-If you want to check what has already been submitted, check here: https://github.com/massif-press/compcon/issues
+If you want to check what has already been submitted, check the [Issues Page](https://github.com/massif-press/compcon/issues).
 
