@@ -9,12 +9,12 @@ To get the data file that contains the NPC classes:
 1. Purchase the [Lancer Core Rulebook](https://massif-press.itch.io/corebook-pdf) from the itch.io storefront.
     - If you already own the book and are logged in to the associated Itch account, you should see a "Download" button at the top of the page that will take you to the downloads page for the book. 
 2. Download the `.lcp` file "LANCER NPC data for COMP/CON".
-3. Navigate to compcon.app and **load the NPC data into the app through the Content Manager in the main menu.**
+3. Navigate to compcon.app and **load the NPC data into the app through "Content Manager" -> "Install Content" in the main menu.**
 
 If you bought Lancer (digital or physical!) and don't have access to this Itch download, please ask on PilotNET's \#lancer-general channel.
 
 ## Is there any way to get the Long Rim/other preview mechs in COMP/CON?
-Official LANCER content can be found on [Massif Press's itch.io page](https://massif-press.itch.io/).  Player-facing LCP content for COMP/CON can be found in the **Download demo** section for any Massif Press publication; GM-facing content (i.e. NPCs) can be purchased alongside the PDF content.
+Official LANCER content can be found on [Massif Press's itch.io page](https://massif-press.itch.io/).  Player-facing LCP content for COMP/CON can be found in the **Download demo** section for any Massif Press publication; GM-facing content (i.e. NPCs) can be purchased alongside the PDF content.  Links to this content (and featured community content) can also be found under "Content Manager" -> "LCP Directory".
 
 Currently, officially published LANCER content includes:
 - [The Long Rim](https://massif-press.itch.io/the-long-rim)
@@ -22,8 +22,9 @@ Currently, officially published LANCER content includes:
 
 Again, check the **Download demo** section for player-facing LCP files.
 
-Besides this published content, there are also deprecated previews for the [White Witch, Orchis, Wraith (Calendula)](https://github.com/Eranziel/lancer-ktb-data), and [Emperor](https://github.com/Eranziel/lancer-wallflower-2-data).  To load these into COMP/CON, click "Code" -> "Download ZIP", then change the file extension from `.zip` to `.lcp`.  More recent previews can be found pinned in PilotNET's \#comp-con channel.
-Use the Content Manager in the COMP/CON main menu to install all of these LCPs, similar to the NPC data. 
+Besides this published content, there are also deprecated previews for the [White Witch, Orchis, Wraith (Calendula)](https://github.com/Eranziel/lancer-ktb-data), and [Emperor](https://github.com/Eranziel/lancer-wallflower-2-data).  To load these into COMP/CON, click "Code" -> "Download ZIP", then change the file extension from `.zip` to `.lcp`.  More recent previews can be found pinned in PilotNET's \#comp-con channel. This content will be officially released along with their respective books, and downloadable through the LCP directory.
+
+In the COMP/CON main menu, navigate to "Content Manager" -> "Install Content" to install all of these LCPs, similar to the NPC data.
 
 # How do I share my pilot(s) with my GM?
 Follow these steps:
