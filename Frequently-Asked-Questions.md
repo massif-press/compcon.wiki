@@ -58,7 +58,8 @@ Not currently, though they are planned to be incorporated in a future NPC update
 
 # How can I make my own homebrew content package?
 ### I have a question about making .lcps!/My .lcp isn't working!
-The structure section is WIP, but here's a wiki article on it: https://github.com/massif-press/compcon/wiki/Homebrew-Content-Packs
+The structure section is WIP, but there is wiki article on it: [[Homebrew-Content-Packs]]
+
 If you want to make something that isn't documented yet, you can look at the structure in the [lancer-data repo](https://github.com/massif-press/lancer-data/tree/master/lib) (the data for the base game).
 
 ### I have a question about homebrew!
