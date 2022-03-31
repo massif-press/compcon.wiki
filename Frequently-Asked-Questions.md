@@ -18,7 +18,7 @@ Official LANCER content can be found on [Massif Press's itch.io page](https://ma
 
 Currently, officially published LANCER content includes:
 - [The Long Rim](https://massif-press.itch.io/the-long-rim)
-- [No Room for a Wallflower: Act 1](https://massif-press.itch.io/no-room-for-a-wallflower-act-1).  
+- [No Room for a Wallflower: Act 1](https://massif-press.itch.io/no-room-for-a-wallflower-act-1)
 
 Again, check the **Download demo** section for player-facing LCP files.
 
