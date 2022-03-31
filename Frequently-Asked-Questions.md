@@ -1,5 +1,5 @@
 # Do I need to pay to make a COMP/CON cloud account?
-Nope! As of June 1st, 2021 cloud accounts are free to create. 
+Nope! As of June 1st, 2021 cloud accounts are free to create.
 
 # Using Lancer Content Packs (LCPs)
 ## There's no NPC classes to choose from in the NPC builder! Where do I get the NPC data?
@@ -14,9 +14,16 @@ To get the data file that contains the NPC classes:
 If you bought Lancer (digital or physical!) and don't have access to this Itch download, please ask on PilotNET's \#lancer-general channel.
 
 ## Is there any way to get the Long Rim/other preview mechs in COMP/CON?
-The Long Rim data is available from Massif's itch along with the PDF here: https://massif-press.itch.io/the-long-rim.
-A Wallflower preview LCP with the Emperor, White Witch, and Kidd, made by Eranziel, can be found in the pins of PilotNET's \#comp-con channel.
-These are both loaded into the app via the Content Manager in the main menu, like the NPC data. 
+Official LANCER content can be found on [Massif Press's itch.io page](https://massif-press.itch.io/).  Player-facing LCP content for COMP/CON can be found in the **Download demo** section for any Massif Press publication; GM-facing content (i.e. NPCs) can be purchased alongside the PDF content.
+
+Currently, officially published LANCER content includes:
+- [The Long Rim](https://massif-press.itch.io/the-long-rim)
+- [No Room for a Wallflower: Act 1](https://massif-press.itch.io/no-room-for-a-wallflower-act-1).  
+
+Again, check the **Download demo** section for player-facing LCP files.
+
+Besides this published content, there are also deprecated previews for the [White Witch, Orchis, Wraith (Calendula)](https://github.com/Eranziel/lancer-ktb-data), and [Emperor](https://github.com/Eranziel/lancer-wallflower-2-data).  To load these into COMP/CON, click "Code" -> "Download ZIP", then change the file extension from `.zip` to `.lcp`.  More recent previews can be found pinned in PilotNET's \#comp-con channel.
+Use the Content Manager in the COMP/CON main menu to install all of these LCPs, similar to the NPC data. 
 
 # How do I share my pilot(s) with my GM?
 Follow these steps:
@@ -30,7 +37,10 @@ Follow these steps:
 
 With the Vault system, your GM pulls your pilot’s saved changes from the cloud whenever they sync their COMP/CON app. If there are discrepancies, make sure that you saved your changes to the vault before your GM syncs!
 
+# Is COMP/CON available on mobile devices?
+COMP/CON can be accessed through most mobile browsers. Although the mobile version has been a secondary focus to the desktop app, you should be able to use compcon.app in landscape mode on most modern tablets, as well as on phones (albeit with more limited features). Expect a more robust tablet mode -- as well as a phone mode -- in the future
 
+In addition, COMP/CON can be saved as a Progressive Web App to most mobile devices, as well as on desktops with browsers that support PWAs.
 
 # I see a Roll20 import function, how do I use it?
 The importer on Roll20's side is not available yet.
@@ -65,6 +75,9 @@ This is usually caused by one of two things.
 ### If there is a risk of my stuff disappearing, how can I make a backup?
 You can take a backup of all of your Comp/Con data by using the "Export All Comp/Con Data" button in the options menu. This will download a `.compcon` file which is a snapshot of everything you have in Comp/Con, including settings and installed LCPs. Using the "Import All Comp/Con Data" on the same options menu will _completely overwrite_ your Comp/Con data with the contents of the selected export file.
 
-# I found something wrong! Or there's something I'd like to see added.
+# Additional Help
+We're currently working on more help resources for COMP/CON, especially for new players and GMs. In the meantime, please stop by [the unofficial LANCER discord](https://discord.gg/rwcpzsU) (and specifically the #comp-con channel) if you have a question or comment for the developers.
+## I found something wrong! Or there's something I'd like to see added.
 There are links to the bug report and feature suggestion forms in CompCon's Menu -> Help.
 If you want to check what has already been submitted, check here: https://github.com/massif-press/compcon/issues
+
