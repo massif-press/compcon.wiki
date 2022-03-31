@@ -1,0 +1,70 @@
+# Do I need to pay to make a COMP/CON cloud account?
+Nope! As of June 1st, 2021 cloud accounts are free to create. 
+
+# Using Lancer Content Packs (LCPs)
+## There's no NPC classes to choose from in the NPC builder! Where do I get the NPC data?
+We're following the free/paid demarcation of the LANCER corebook, so NPC data is only available to owners of the paid version of the book. 
+
+To get the data file that contains the NPC classes:
+1. Purchase the Lancer Core Rulebook from the itch.io storefront: https://massif-press.itch.io/corebook-pdf. 
+    - If you already own the book and are logged in to the associated Itch account, you should see a "Download" button at the top of the page that will take you to the downloads page for the book. 
+2. Download the `.lcp` file "LANCER NPC data for COMP/CON".
+3. Navigate to compcon.app and **load the NPC data into the app through the Content Manager in the main menu.**
+
+If you bought Lancer (digital or physical!) and don't have access to this Itch download, please ask on PilotNET's \#lancer-general channel.
+
+## Is there any way to get the Long Rim/other preview mechs in COMP/CON?
+The Long Rim data is available from Massif's itch along with the PDF here: https://massif-press.itch.io/the-long-rim.
+A Wallflower preview LCP with the Emperor, White Witch, and Kidd, made by Eranziel, can be found in the pins of PilotNET's \#comp-con channel.
+These are both loaded into the app via the Content Manager in the main menu, like the NPC data. 
+
+# How do I share my pilot(s) with my GM?
+Follow these steps:
+1. Double check that both you and your GM are using the same LCP versions for any content your pilot uses. 
+2. Have both yourself and your GM create and log into a COMP/CON account.
+3. Navigate to the Pilot Roster in List view. Ensure your pilots are saved to the cloud by clicking the Cloud Save icon in the top navbar.
+4. Click the “Options” gear for the pilot you want to share, and select “COMP/CON Vault Record”.
+5. Copy the pilot code and share it with your GM.
+6. Have your GM “Add New Pilot” and select “Vault Import”. Have them paste your Vault Code into the prompt and import.
+7. Verify that the pilot on your GM’s side has a Checked Cloud icon, indicating that the pilot belongs to another user. 
+
+With the Vault system, your GM pulls your pilot’s saved changes from the cloud whenever they sync their COMP/CON app. If there are discrepancies, make sure that you saved your changes to the vault before your GM syncs!
+
+
+
+# I see a Roll20 import function, how do I use it?
+The importer on Roll20's side is not available yet.
+
+# How do I add an Exotic Item to my Pilot?
+1. Install the LCP with the Exotic equipment you want (e.g. Lancer Wallflower Data for Wallflower Exotics).
+2. On COMP/CON's main page, click on "Options".  Within the Options menu, under "Advanced Options", enable "Show Exotic items in the Compendium".
+3. Open your pilot's sheet, and navigate to Tactical Profile.  Under the Special Equipment section, click on "Add Exotic Equipment" and equip the desired Exotic just as any other piece of equipment.
+
+### What if I'm a GM who wants to control which Exotic items my players can see?
+Exotic items are currently managed on the players' side.  If the honor system isn't an option for your table, the only way to limit the available Exotic items would be to create and share a custom LCP that only includes the gear to which the players should have access.  A new custom LCP would be necessary every time the players unlock a new Exotic. 
+
+# Are Eidolons Available in COMP/CON?
+Not currently, though they are planned to be incorporated in a future NPC update.
+
+# How can I make my own homebrew content package?
+### I have a question about making .lcps!/My .lcp isn't working!
+The structure section is WIP, but here's a wiki article on it: https://github.com/massif-press/compcon/wiki/Homebrew-Content-Packs
+If you want to make something that isn't documented yet, you can look at the structure in the lancer-data repo (the data for the base game): https://github.com/massif-press/lancer-data/tree/master/lib
+
+### I have a question about homebrew!
+Please make sure that it's not answered by the wiki article linked above - if it isn't, ask on PilotNET's \#compcon-homebrew channel. 
+
+# I'm a COMP/CON power user. How can I make pilots more quickly?
+From COMP/CON's main page, navigate to "Options".  Under "Advanced Options, click "Enable quick pilot creation and level-up."  This will allow you to skip most of the required steps of creating a new pilot.  **This setting is recommended for experienced players only.** New players are recommended to either select a prebuilt template or follow the pilot creation wizard to become more acclimated with the rules.
+
+# All my pilots just disappeared!/All my stuff is gone!
+This is usually caused by one of two things.
+1. **All of your COMP/CON data is gone** - Pilots, NPCs, encounters, and installed LCPs. This is typically caused by clearing your cache or cookies, or running COMP/CON inside a private/incognito window. It can also be caused by privacy extensions in your browser, or disk cleaning utilities like CCleaner. There is really nothing we can do about this - Comp/Con stores its data in your browser's local storage, and if it gets wiped there is no backup unless you made one.
+2. **Pilots are gone, but NPCs and installed LCPs are still there.** In this case, one of your pilots has something (talent, core bonus, frame, system, weapon, etc...) from an LCP you updated, disabled, or uninstalled. The good news is that your pilots are still there, just not being shown. Re-enabling/installing the LCP in question will usually make them appear again. Make sure to remove all affected items from your pilots before removing the LCP again, otherwise they will again not be shown. If re-enabling or installing the LCP in question does not bring back your pilots, someone in PilotNET's \#comp-con channel may be able to help you if you ask nicely. **This is not a guarantee for support. Use non-official LCPs at your own risk.**
+
+### If there is a risk of my stuff disappearing, how can I make a backup?
+You can take a backup of all of your Comp/Con data by using the "Export All Comp/Con Data" button in the options menu. This will download a `.compcon` file which is a snapshot of everything you have in Comp/Con, including settings and installed LCPs. Using the "Import All Comp/Con Data" on the same options menu will _completely overwrite_ your Comp/Con data with the contents of the selected export file.
+
+# I found something wrong! Or there's something I'd like to see added.
+There are links to the bug report and feature suggestion forms in CompCon's Menu -> Help.
+If you want to check what has already been submitted, check here: https://github.com/massif-press/compcon/issues
