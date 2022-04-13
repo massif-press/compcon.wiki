@@ -26,7 +26,11 @@ Again, check the **Download demo** section for player-facing LCP files.
 In the COMP/CON main menu, navigate to "Content Manager" -> "Install Content" to install all of these LCPs, similar to the NPC data.
 
 # How do I share my pilot(s) with my GM?
-Follow these steps:
+## COMP/CON v2.3.0 & Above (KTB & Cloud Rework Release)
+WIP
+
+## COMP/CON v2.2.38 & Earlier
+If you are still using the [old version of COMP/CON (v2.2.38)](https://compcon-old.netlify.app/#/), follow these steps:
 1. Double check that both you and your GM are using the same LCP versions for any content your pilot uses. 
 2. Have both yourself and your GM create and log into a COMP/CON account.
 3. Navigate to the Pilot Roster in List view. Ensure your pilots are saved to the cloud by clicking the Cloud Save icon in the top navbar.
