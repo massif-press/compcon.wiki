@@ -19,10 +19,9 @@ Official LANCER content can be found on [Massif Press's itch.io page](https://ma
 Currently, officially published LANCER content includes:
 - [The Long Rim](https://massif-press.itch.io/the-long-rim)
 - [No Room for a Wallflower: Act 1](https://massif-press.itch.io/no-room-for-a-wallflower-act-1)
+- [The Karrakin Trade Baronies](https://massif-press.itch.io/field-guide-the-karrakin-trade-baronies)
 
 Again, check the **Download demo** section for player-facing LCP files.
-
-Besides this published content, there are also deprecated previews for the [White Witch, Orchis, Wraith (Calendula)](https://github.com/Eranziel/lancer-ktb-data), and [Emperor](https://github.com/Eranziel/lancer-wallflower-2-data).  To load these into COMP/CON, click "Code" -> "Download ZIP", then change the file extension from `.zip` to `.lcp`.  More recent previews can be found pinned in PilotNET's \#comp-con channel. This content will be officially released along with their respective books, and downloadable through the LCP directory.
 
 In the COMP/CON main menu, navigate to "Content Manager" -> "Install Content" to install all of these LCPs, similar to the NPC data.
 
