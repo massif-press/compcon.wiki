@@ -72,6 +72,13 @@ Please make sure that it's not answered by the wiki article linked above - if it
 # I'm a COMP/CON power user. How can I make pilots more quickly?
 From COMP/CON's main page, navigate to "Options".  Under "Advanced Options, click "Enable quick pilot creation and level-up."  This will allow you to skip most of the required steps of creating a new pilot.  **This setting is recommended for experienced players only.** New players are recommended to either select a prebuilt template or follow the pilot creation wizard to become more acclimated with the rules.
 
+# I'm stuck on an older version of COMP/CON! How do I update to the latest version?
+This is due to an old Service Worker issue from an older version of COMP/CON.  Do the following steps:
+1. Open up your browser's devtools (ctrl+shift+i).
+2. Navigate to the Application Tab -> Service Workers.
+3. Click "Unregister".
+4. Refresh the page.
+
 # All my pilots just disappeared!/All my stuff is gone!
 This is usually caused by one of two things.
 1. **All of your COMP/CON data is gone** - Pilots, NPCs, encounters, and installed LCPs. This is typically caused by clearing your cache or cookies, or running COMP/CON inside a private/incognito window. It can also be caused by privacy extensions in your browser, or disk cleaning utilities like CCleaner. There is really nothing we can do about this - Comp/Con stores its data in your browser's local storage, and if it gets wiped there is no backup unless you made one.
