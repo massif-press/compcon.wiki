@@ -57,8 +57,16 @@ The importer on Roll20's side is not available yet.
 ### What if I'm a GM who wants to control which Exotic items my players can see?
 Exotic items are currently managed on the players' side.  If the honor system isn't an option for your table, the only way to limit the available Exotic items would be to create and share a custom LCP that only includes the gear to which the players should have access.  A new custom LCP would be necessary every time the players unlock a new Exotic. 
 
-# Are Eidolons Available in COMP/CON?
+# Special Content
+## Is the Long Rim manna system available in COMP/CON?
+Not at this time, though it can be approximated by adding Pilot Reserves (under a pilot's Narrative Profile) and selecting from the Pilot Bonuses tab, while tracking manna in under pilot notes.
+![image](https://user-images.githubusercontent.com/44978587/163247301-436a9ffc-b9c2-427d-a5e2-ff1d19e8fe83.png)
+
+## Are Eidolons available in COMP/CON?
 Not currently, though they are planned to be incorporated in a future NPC update.
+
+## Are KTB Bonds available in COMP/CON?
+Bonds are available in the Compendium on the latest version of COMP/CON.  Pilot integration will be incorporated in the near future.
 
 # How can I make my own homebrew content package?
 ### I have a question about making .lcps!/My .lcp isn't working!
