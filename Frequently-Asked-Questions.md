@@ -99,6 +99,14 @@ This is due to an old Service Worker issue from an older version of COMP/CON.  D
 3. Click "Unregister".
 4. Refresh the page.
 
+### Mobile users on Chrome
+Navigate to the URL chrome://serviceworker-internals and unregister the Service Worker for compcon.app.
+
+### All other mobile users
+1. Ensure your pilot data is backed up either to a local .compcon backup or to the cloud. 
+2. Clear your browser data for compcon.app. 
+3. Reload compcon.app and sign in again, and you should be on the latest version. 
+
 # All my pilots just disappeared!/All my stuff is gone!
 This is usually caused by one of two things.
 1. **All of your COMP/CON data is gone** - Pilots, NPCs, encounters, and installed LCPs. This is typically caused by clearing your cache or cookies, or running COMP/CON inside a private/incognito window. It can also be caused by privacy extensions in your browser, or disk cleaning utilities like CCleaner. There is really nothing we can do about this - Comp/Con stores its data in your browser's local storage, and if it gets wiped there is no backup unless you made one.
