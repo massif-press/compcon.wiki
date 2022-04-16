@@ -31,7 +31,18 @@ In the COMP/CON main menu, navigate to "Content Manager" -> "Install Content" to
 
 # How do I share my pilot(s) with my GM?
 ## COMP/CON v2.3.0 & Above (KTB & Cloud Rework Release)
-WIP
+To share a pilot with another user so that the user can keep track of the pilot’s changes, perform the following steps:
+1. Create and log into a COMP/CON account if you haven’t already. 
+2. Enter Pilot Management for the Pilot you wish to share. 
+3. In the navbar at the bottom of the screen, there should be an curved arrow icon to the right of the navbar’s divider. Click the arrow icon. 
+4. If this pilot does not yet have a code, click “generate code”. Wait for the code to be generated. 
+5. Once the 6-digit code is generated, copy it and send it to your desired recipients. This code will last for 90 days, after which a new code will need to be generated. 
+
+If you wish to import another player’s pilot via their share code:
+1. Navigate to the Pilot Roster. 
+2. At the bottom of the roster, click the **Import Pilot** button. 
+3. Select “Import From Code”, then enter the share code you received and click **Search**. 
+4. You will have an option to either import the Pilot as a copy tied to your account (allowing you to edit the Pilot), or as a remote Pilot tied to the original owner’s account (which will track the owner’s changes to the Pilot). 
 
 ## COMP/CON v2.2.38 & Earlier
 If you are still using the [old version of COMP/CON (v2.2.38)](https://compcon-old.netlify.app/#/), follow these steps:
