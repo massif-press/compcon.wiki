@@ -36,7 +36,7 @@ To share a pilot with another user so that the user can keep track of the pilot�
 2. Enter Pilot Management for the Pilot you wish to share. 
 3. In the navbar at the bottom of the screen, there should be an curved arrow icon to the right of the navbar’s divider. Click the arrow icon. 
 4. If this pilot does not yet have a code, click “generate code”. Wait for the code to be generated. 
-5. Once the 6-digit code is generated, copy it and send it to your desired recipients. This code will last for 90 days, after which a new code will need to be generated. 
+5. Once the 6-digit code is generated, copy it and send it to your desired recipients. This code will last for 90 days, after which a new code will need to be generated and shared again. 
 
 If you wish to import another player’s pilot via their share code:
 1. Navigate to the Pilot Roster. 
