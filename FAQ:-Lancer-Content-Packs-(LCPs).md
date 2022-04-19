@@ -1,4 +1,4 @@
-## There's no NPC classes to choose from in the NPC builder! Where do I get the NPC data?
+## Where do I get the NPC data?
 We're following the free/paid demarcation of the LANCER corebook, so NPC data is only available to owners of the paid version of the book. 
 
 To get the data file that contains the NPC classes:
