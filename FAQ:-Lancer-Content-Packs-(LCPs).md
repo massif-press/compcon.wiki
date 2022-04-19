@@ -9,7 +9,7 @@ To get the data file that contains the NPC classes:
 
 ![image](https://user-images.githubusercontent.com/44978587/163249009-0db1d810-d571-4286-a22e-33225bcd74d5.png)
 
-If you bought Lancer (digital or physical!) and don't have access to this Itch download, please ask on PilotNET's \#lancer-general channel.
+If you bought Lancer (digital or physical!) and don't have access to this Itch download, please contact massifpress@gmail.com or ask on Pilot NET's \#lancer-general channel.
 
 ## Is there any way to get the Long Rim/other preview mechs in COMP/CON?
 Official LANCER content can be found on [Massif Press's itch.io page](https://massif-press.itch.io/).  Player-facing LCP content for COMP/CON can be found in the **Download demo** section for any Massif Press publication; GM-facing content (i.e. NPCs) can be purchased alongside the PDF content.  Links to this content (and featured community content) can also be found under "Content Manager" -> "LCP Directory".
