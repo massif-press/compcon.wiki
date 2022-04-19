@@ -1,6 +1,7 @@
 * [[Home]]
-* [[Code of Conduct]]
-* [[Contributor's Guide]]
+* [Changelog](https://github.com/massif-press/compcon/blob/master/CHANGELOG.md)
+* [Code of Conduct](https://github.com/massif-press/compcon/blob/master/CODE_OF_CONDUCT.md)
+* [Contributor's Guide](https://github.com/massif-press/compcon/blob/master/CONTRIBUTORS.md)
 * [[Frequently Asked Questions]]
   * [[Lancer Content Packs|FAQ: Lancer Content Packs (LCPs)]]
   * [[Sharing Pilots|FAQ: Sharing Pilots]]
