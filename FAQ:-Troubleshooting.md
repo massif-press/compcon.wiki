@@ -1,0 +1,29 @@
+## How do I update to the latest version?
+Usually, COMP/CON automatically checks for updates and lets the user know when an update is available.  However, on some older versions of COMP/CON (v2.2.35 in particular), COMP/CON becomes "stuck" and cannot update to the latest version.  This is due to an old Service Worker issue from an older version of COMP/CON.  Do the following steps:
+1. Open up your browser's devtools (ctrl+shift+i).
+2. Navigate to the Application Tab -> Service Workers.
+3. Click "Unregister".
+4. Refresh the page.
+
+### Mobile users on Chrome
+Navigate to the URL chrome://serviceworker-internals and unregister the Service Worker for compcon.app.
+
+### All other mobile users
+1. Ensure your pilot data is backed up either to a local .compcon backup or to the cloud. 
+2. Clear your browser data for compcon.app. 
+3. Reload compcon.app and sign in again, and you should be on the latest version. 
+
+## My pilots are missing/My stuff is gone!
+Before you panic, check the following information:
+
+### Navigate away from the current page and back again.
+Sometimes content retrieved from Cloud storage needs time to load before it can be displayed.  Changing your page (e.g. navigating to the Pilot Roster before heading back to your pilot) may properly refresh the site.
+
+### Check Content Management.
+After updating to a new LCP, some pilots may be flagged for using an old version of an LCP.  If this is the case, there will be a red crossed folder icon on the **Content Management** bar on the main page.  Check under **Content Management** to see which pilots are affected and follow the instructions provided.  Usually, if a pilot is disabled due to using data from an out-of-date LCP, and you have the latest version of that LCP already installed, you can safely force the pilot to load and reappear in your Pilot Roster.
+
+### All of your COMP/CON data is gone - Pilots, NPCs, encounters, and installed LCPs. 
+This is typically caused by clearing your cache or cookies, or running COMP/CON inside a private/incognito window. It can also be caused by privacy extensions in your browser, or disk cleaning utilities like CCleaner. There is really nothing we can do about this - COMP/CON stores its data in your browser's local storage, and if it gets wiped there is no backup unless you made one (see below).  If you have a Cloud account and are currently logged out, you can retrieve a copy of your Cloud data by logging back in and performing a **Smart Sync**.  Alternatively, if you use COMP/CON on different browsers (e.g. mobile and desktop), you may be able to create a local or Cloud backup using data from one of your other browsers.
+
+### If there is a risk of my stuff disappearing, how can I make a backup?
+You can take a backup of all of your COMP/CON data by using the "EXPORT ALL COMP/CON DATA" button in the options menu. This will download a `.compcon` file which is a snapshot of everything you have in COMP/CON, including settings and installed LCPs. Using the "IMPORT ALL COMP/CON DATA" on the same options menu will _completely overwrite_ your COMP/CON data with the contents of the selected export file.
