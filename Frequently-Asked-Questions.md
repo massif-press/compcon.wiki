@@ -9,7 +9,7 @@ Please check these sub pages for the topic(s) relevant to you:
 Nope! As of June 1st, 2021 cloud accounts are free to create.
 
 ## Is COMP/CON available on mobile devices?
-COMP/CON can be accessed through most mobile browsers. Although the mobile version has been a secondary focus to the desktop app, you should be able to use compcon.app in landscape mode on most modern tablets, as well as on phones (albeit with more limited features). Expect a more robust tablet mode -- as well as a phone mode -- in the future
+COMP/CON can be accessed through most mobile browsers. Although the mobile version has been a secondary focus to the desktop app, you should be able to use compcon.app in landscape mode on most modern tablets, as well as on phones (albeit with more limited features). Expect a more robust tablet mode -- as well as a phone mode -- in the future.
 
 In addition, COMP/CON can be saved as a Progressive Web App to most mobile devices, as well as on desktops with browsers that support PWAs.
 
