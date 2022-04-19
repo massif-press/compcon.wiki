@@ -10,7 +10,7 @@ This project and everyone participating in it is governed by our [Code of Conduc
 
 ## What should I know before I get started?
 
-First, dev discussion is mostly handled in the #comp-con channel of the [Official LANCER Discord](https://discord.gg/rwcpzsU), and participation in that channel is a requirement for pull request acceptance. After your first accepted pull request, you'll get the Comp-Con Dev role.
+First, dev discussion is mostly handled in the #comp-con channel of the [Unofficial LANCER Discord](https://discord.gg/rwcpzsU), and participation in that channel is a requirement for pull request acceptance. After your first accepted pull request, you'll get the Comp-Con Dev role.
 
 To pull and build COMP/CON locally:
 
