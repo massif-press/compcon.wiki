@@ -1,4 +1,4 @@
-## How do I update to the latest version?
+# How do I update to the latest version?
 Usually, COMP/CON automatically checks for updates and lets the user know when an update is available.  However, on some older versions of COMP/CON (v2.2.35 in particular), COMP/CON becomes "stuck" and cannot update to the latest version.  This is due to an old Service Worker issue from an older version of COMP/CON.  Do the following steps:
 1. Open up your browser's devtools (ctrl+shift+i).
 2. Navigate to the Application Tab -> Service Workers.
@@ -13,7 +13,7 @@ Navigate to the URL chrome://serviceworker-internals and unregister the Service 
 2. Clear your browser data for compcon.app. 
 3. Reload compcon.app and sign in again, and you should be on the latest version. 
 
-## My pilots are missing/My stuff is gone!
+# My pilots are missing/My stuff is gone!
 Before you panic, check the following information:
 
 ### Navigate away from the current page and back again.
