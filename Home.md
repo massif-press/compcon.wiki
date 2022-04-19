@@ -11,8 +11,8 @@
 - [Report a Bug/Suggest a Feature](https://forms.gle/pj6o8BzxCe4xGQ5M7)
 
 ## For Developers
-- [Code of Conduct](https://github.com/massif-press/compcon/blob/master/CODE_OF_CONDUCT.md)
-- [Contributor Guidelines](https://github.com/massif-press/compcon/blob/master/CONTRIBUTORS.md)
+- [[Code of Conduct]]
+- [[Setup & Contribution Guidelines|Contributor's Guide]]
 
 ---
 
