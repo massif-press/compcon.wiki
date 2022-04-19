@@ -1,6 +1,9 @@
 # COMP/CON Wiki
 
 ### A Player & GM Toolkit for the [LANCER TTRPG by Massif Press](https://massif-press.itch.io/lancer-core-book)
+* [Official Massif Press Website](https://massif.netlify.app/)
+* [Massif Press itch.io Webstore](https://massif-press.itch.io/)
+* [Pilot NET](https://discord.gg/rwcpzsU), the unofficial Lancer Discord
 
 ## For Users
 - [COMP/CON in the Browser](https://compcon.app)
