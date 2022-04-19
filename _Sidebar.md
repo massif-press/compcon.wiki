@@ -7,4 +7,3 @@
   * [[Expansion Content|FAQ: Expansion Content]]
   * [[Homebrew Content|FAQ: Homebrew Content]]
   * [[Troubleshooting|FAQ: Troubleshooting]]
-* [[Homebrew Content Packs]]
