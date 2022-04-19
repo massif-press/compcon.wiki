@@ -1,3 +1,14 @@
+## Via Statblock
+1. Navigate to the Pilot Roster. Click on the "Gear" icon for the pilot of which you want a statblock.
+2. Click on "Generate Statblock".
+3. You can optionally include the pilot's mech, create a compact & mech-focused statblock, or add emojis from the Pilot NET Discord.
+4. When satisfied, select the contents of the statblock and copy them to your clipboard (ctrl+C or right click -> Copy).
+
+GIF Example from NordicNinja on Pilot NET:
+
+![compcon_buildsummary](https://user-images.githubusercontent.com/44978587/164083034-c96c4131-905b-41be-8a71-e2476af76dec.gif)
+
+
 ## Via Share Code (COMP/CON v2.3+, requires account)
 If you and another user each have a COMP/CON account, you can share read-only copy of a pilot with that user that tracks your updates as you save them to the cloud.
 
