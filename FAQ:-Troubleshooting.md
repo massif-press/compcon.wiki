@@ -35,5 +35,4 @@ You can also manage your data and backups within the **OPTIONS** menu, also avai
 # Additional Help
 We're currently working on more help resources for COMP/CON, especially for new players and GMs. In the meantime, please stop by [the unofficial LANCER discord](https://discord.gg/rwcpzsU) (and specifically the #comp-con channel) if you have a question or comment for the developers.
 ### I found something wrong! Or there's something I'd like to see added.
-A quick link to the [bug report form](https://forms.gle/pj6o8BzxCe4xGQ5M7) can be found within the **HELP** menu on COMP/CON's main page.
-If you want to check what has already been submitted, check the [Issues Page](https://github.com/massif-press/compcon/issues).
+Before making a report, check the [Issues Page](https://github.com/massif-press/compcon/issues) to see if your issue is already known. Otherwise, a quick link to the [bug report form](https://forms.gle/pj6o8BzxCe4xGQ5M7) can be found within the **HELP** menu on COMP/CON's main page.
