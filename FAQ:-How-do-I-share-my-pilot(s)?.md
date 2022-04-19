@@ -1,0 +1,42 @@
+## COMP/CON v2.3.0 & Above (KTB & Cloud Rework Release)
+To share a pilot with another user so that the user can keep track of the pilot’s changes, perform the following steps:
+1. Create and log into a COMP/CON account if you haven’t already. 
+2. Enter Pilot Management for the Pilot you wish to share. 
+3. In the navbar at the bottom of the screen, there should be an curved arrow icon to the right of the navbar’s divider. Click the arrow icon
+
+![image](https://user-images.githubusercontent.com/44978587/163881008-f1e6f157-9a6d-408c-ad5f-493d49702497.png)
+
+4. If this pilot does not yet have a code, click “generate code”. Wait for the code to be generated.
+
+![image](https://user-images.githubusercontent.com/44978587/163881041-1d3abe6f-4631-44a4-80a7-02a62b59d287.png)
+
+5. Once the 6-digit code is generated, copy it and send it to your desired recipients. This code will last for 90 days, after which a new code will need to be generated and shared again. 
+
+![image](https://user-images.githubusercontent.com/44978587/163881617-0db26056-29c9-4b19-82a2-4e9da539b217.png)
+
+
+If you wish to import another player’s pilot via their share code:
+1. Navigate to the Pilot Roster. 
+2. At the bottom of the roster, click the **Import Pilot** button. 
+
+![image](https://user-images.githubusercontent.com/44978587/163881506-c8472efa-21ca-4b8d-b4e9-7961adcc5658.png)
+
+3. Select “Import From Code”, then enter the share code you received and click **Search**. 
+
+![image](https://user-images.githubusercontent.com/44978587/163881653-36df434e-8bcf-4dcf-a6bf-466c3157f67b.png)
+
+4. You will have an option to either import the Pilot as an editable copy tied to your account, or as **read-only** remote Pilot tied to the original owner’s account (which will track the owner’s changes to the Pilot). 
+
+![image](https://user-images.githubusercontent.com/44978587/163881730-de33a953-7b75-46ce-b227-3a199df391c8.png)
+
+## COMP/CON v2.2.38 & Earlier
+If you are still using the [old version of COMP/CON (v2.2.38)](https://compcon-old.netlify.app/#/), follow these steps:
+1. Double check that both you and your GM are using the same LCP versions for any content your pilot uses. 
+2. Have both yourself and your GM create and log into a COMP/CON account.
+3. Navigate to the Pilot Roster in List view. Ensure your pilots are saved to the cloud by clicking the Cloud Save icon in the top navbar.
+4. Click the “Options” gear for the pilot you want to share, and select “COMP/CON Vault Record”.
+5. Copy the pilot code and share it with your GM.
+6. Have your GM “Add New Pilot” and select “Vault Import”. Have them paste your Vault Code into the prompt and import.
+7. Verify that the pilot on your GM’s side has a Checked Cloud icon, indicating that the pilot belongs to another user. 
+
+With the Vault system, your GM pulls your pilot’s saved changes from the cloud whenever they sync their COMP/CON app. If there are discrepancies, make sure that you saved your changes to the vault before your GM syncs!
