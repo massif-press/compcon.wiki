@@ -58,6 +58,9 @@ COMP/CON supports exporting and importing data files for a given pilot.  This me
 
 **NOTE: If you already have a pilot with the same unique ID as the pilot you are importing, you will be prompted to instead create a copy of that pilot.**
 
+## Roll20 Import?
+The importer on Roll20's side is not available yet.  For more information, check the \#lancer-vtt channel on the Pilot NET Discord.
+
 ## Via Vault Code (COMP/CON v2.2)
 If you are still using the [old version of COMP/CON (v2.2.38)](https://compcon-old.netlify.app/#/), follow these steps:
 1. Double check that both you and your GM are using the same LCP versions for any content your pilot uses. 
@@ -69,3 +72,4 @@ If you are still using the [old version of COMP/CON (v2.2.38)](https://compcon-o
 7. Verify that the pilot on your GM’s side has a Checked Cloud icon, indicating that the pilot belongs to another user. 
 
 With the Vault system, your GM pulls your pilot’s saved changes from the cloud whenever they sync their COMP/CON app. If there are discrepancies, make sure that you saved your changes to the vault before your GM syncs!
+
