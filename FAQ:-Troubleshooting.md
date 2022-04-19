@@ -25,8 +25,12 @@ After updating to a new LCP, some pilots may be flagged for using an old version
 ### All of your COMP/CON data is gone - Pilots, NPCs, encounters, and installed LCPs. 
 This is typically caused by clearing your cache or cookies, or running COMP/CON inside a private/incognito window. It can also be caused by privacy extensions in your browser, or disk cleaning utilities like CCleaner. There is really nothing we can do about this - COMP/CON stores its data in your browser's local storage, and if it gets wiped there is no backup unless you made one (see below).  If you have a Cloud account and are currently logged out, you can retrieve a copy of your Cloud data by logging back in and performing a **Smart Sync**.  Alternatively, if you use COMP/CON on different browsers (e.g. mobile and desktop), you may be able to create a local or Cloud backup using data from one of your other browsers.
 
-### If there is a risk of my stuff disappearing, how can I make a backup?
-You can take a backup of all of your COMP/CON data by using the "EXPORT ALL COMP/CON DATA" button in the options menu. This will download a `.compcon` file which is a snapshot of everything you have in COMP/CON, including settings and installed LCPs. Using the "IMPORT ALL COMP/CON DATA" on the same options menu will _completely overwrite_ your COMP/CON data with the contents of the selected export file.
+### Can I make a local backup of my data?
+You can save a local backup of all of your COMP/CON data by clicking **CREATE DATA BACKUP** on the main page.  This will download a `.compcon` file, which is a snapshot of everything you have in COMP/CON, including settings and installed LCPs. Clicking **LOAD DATA BACKUP** on the main page will let you upload a `.compcon` file and _completely overwrite_ your COMP/CON data with the contents of the file.
+
+![image](https://user-images.githubusercontent.com/44978587/164049803-e5263cc6-06ea-44a6-b6a1-1e8b34ca2abb.png)
+
+You can also manage your data and backups within the **OPTIONS** menu, also available from the main page.
 
 # Additional Help
 We're currently working on more help resources for COMP/CON, especially for new players and GMs. In the meantime, please stop by [the unofficial LANCER discord](https://discord.gg/rwcpzsU) (and specifically the #comp-con channel) if you have a question or comment for the developers.
