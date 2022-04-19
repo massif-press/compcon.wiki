@@ -1,4 +1,4 @@
-## COMP/CON v2.3.0 & Above (KTB & Cloud Rework Release)
+## Via Share Code (COMP/CON v2.3+)
 To share a pilot with another user so that the user can keep track of the pilot’s changes, perform the following steps:
 1. Create and log into a COMP/CON account if you haven’t already. 
 2. Enter Pilot Management for the Pilot you wish to share. 
@@ -29,7 +29,7 @@ If you wish to import another player’s pilot via their share code:
 
 ![image](https://user-images.githubusercontent.com/44978587/163881730-de33a953-7b75-46ce-b227-3a199df391c8.png)
 
-## COMP/CON v2.2.38 & Earlier
+## Via Vault Code (COMP/CON v2.2)
 If you are still using the [old version of COMP/CON (v2.2.38)](https://compcon-old.netlify.app/#/), follow these steps:
 1. Double check that both you and your GM are using the same LCP versions for any content your pilot uses. 
 2. Have both yourself and your GM create and log into a COMP/CON account.
