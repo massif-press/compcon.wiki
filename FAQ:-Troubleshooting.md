@@ -27,3 +27,9 @@ This is typically caused by clearing your cache or cookies, or running COMP/CON 
 
 ### If there is a risk of my stuff disappearing, how can I make a backup?
 You can take a backup of all of your COMP/CON data by using the "EXPORT ALL COMP/CON DATA" button in the options menu. This will download a `.compcon` file which is a snapshot of everything you have in COMP/CON, including settings and installed LCPs. Using the "IMPORT ALL COMP/CON DATA" on the same options menu will _completely overwrite_ your COMP/CON data with the contents of the selected export file.
+
+# Additional Help
+We're currently working on more help resources for COMP/CON, especially for new players and GMs. In the meantime, please stop by [the unofficial LANCER discord](https://discord.gg/rwcpzsU) (and specifically the #comp-con channel) if you have a question or comment for the developers.
+### I found something wrong! Or there's something I'd like to see added.
+There are links to the bug report and feature suggestion forms in CompCon's Menu -> Help.
+If you want to check what has already been submitted, check the [Issues Page](https://github.com/massif-press/compcon/issues).
