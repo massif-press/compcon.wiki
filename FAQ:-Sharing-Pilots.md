@@ -1,5 +1,7 @@
 ## Via Share Code (COMP/CON v2.3+)
-To share a pilot with another user so that the user can keep track of the pilot’s changes, perform the following steps:
+If you and another user each have a COMP/CON account, you can share read-only copy of a pilot with that user that tracks your updates as you save them to the cloud.
+
+### Generating a Pilot Share Code
 1. Create and log into a COMP/CON account if you haven’t already. 
 2. Enter Pilot Management for the Pilot you wish to share. 
 3. In the navbar at the bottom of the screen, there should be an curved arrow icon to the right of the navbar’s divider. Click the arrow icon
@@ -15,7 +17,7 @@ To share a pilot with another user so that the user can keep track of the pilot�
 ![image](https://user-images.githubusercontent.com/44978587/163881617-0db26056-29c9-4b19-82a2-4e9da539b217.png)
 
 
-If you wish to import another player’s pilot via their share code:
+### Importing Via Share Code
 1. Navigate to the Pilot Roster. 
 2. At the bottom of the roster, click the **Import Pilot** button. 
 
@@ -30,7 +32,9 @@ If you wish to import another player’s pilot via their share code:
 ![image](https://user-images.githubusercontent.com/44978587/163881730-de33a953-7b75-46ce-b227-3a199df391c8.png)
 
 ## Via File Import
-COMP/CON supports exporting and importing data files for a given pilot.  This method of sharing does **NOT** require a COMP/CON account.  To export a pilot's data to a file:
+COMP/CON supports exporting and importing data files for a given pilot.  This method of sharing does **NOT** require a COMP/CON account.
+
+### Exporting a Pilot File
 1. Navigate to the Pilot Roster. Click on the "Gear" icon for the pilot you wish to export.
 2. Click on "Export Pilot."
 
@@ -40,7 +44,7 @@ COMP/CON supports exporting and importing data files for a given pilot.  This me
 
 ![image](https://user-images.githubusercontent.com/44978587/164068441-626ccdaf-cbbc-4440-a584-8cee83bc7b9d.png)
 
-To import a pilot from a file:
+### Importing a Pilot File
 1. Navigate to the Pilot Roster.  At the bottom of the roster, click "IMPORT PILOT".
 
 ![image](https://user-images.githubusercontent.com/44978587/164068620-e39ce2f8-8b21-46ca-b6f4-67613fee4ea4.png)
