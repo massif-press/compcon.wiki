@@ -19,7 +19,7 @@ If you wish to import another player’s pilot via their share code:
 1. Navigate to the Pilot Roster. 
 2. At the bottom of the roster, click the **Import Pilot** button. 
 
-![image](https://user-images.githubusercontent.com/44978587/163881506-c8472efa-21ca-4b8d-b4e9-7961adcc5658.png)
+![image](https://user-images.githubusercontent.com/44978587/164068620-e39ce2f8-8b21-46ca-b6f4-67613fee4ea4.png)
 
 3. Select “Import From Code”, then enter the share code you received and click **Search**. 
 
@@ -28,6 +28,31 @@ If you wish to import another player’s pilot via their share code:
 4. You will have an option to either import the Pilot as an editable copy tied to your account, or as **read-only** remote Pilot tied to the original owner’s account (which will track the owner’s changes to the Pilot). 
 
 ![image](https://user-images.githubusercontent.com/44978587/163881730-de33a953-7b75-46ce-b227-3a199df391c8.png)
+
+## Via File Import
+COMP/CON supports exporting and importing data files for a given pilot.  This method of sharing does **NOT** require a COMP/CON account.  To export a pilot's data to a file:
+1. Navigate to the Pilot Roster. Click on the "Gear" icon for the pilot you wish to export.
+2. Click on "Export Pilot."
+
+![image](https://user-images.githubusercontent.com/44978587/164068176-d5006e33-42f7-408f-885c-9ff3df910961.png)
+
+3. Click on "EXPORT PILOT DATA FILE" to save a `.json` file named after the pilot's callsign.
+
+![image](https://user-images.githubusercontent.com/44978587/164068441-626ccdaf-cbbc-4440-a584-8cee83bc7b9d.png)
+
+To import a pilot from a file:
+1. Navigate to the Pilot Roster.  At the bottom of the roster, click "IMPORT PILOT".
+
+![image](https://user-images.githubusercontent.com/44978587/164068620-e39ce2f8-8b21-46ca-b6f4-67613fee4ea4.png)
+
+2. Select “Import From File”, then click the paperclip icon.
+
+![image](https://user-images.githubusercontent.com/44978587/164069008-c671799b-fe1f-4b6f-bb2f-0579e7912746.png)
+
+3. Select the file you wish to import.  **NOTE: Only valid pilot `.json` files will be accepted.**
+4. Click the "IMPORT" button that displays after the upload.  
+
+**NOTE: If you already have a pilot with the same unique ID as the pilot you are importing, you will be prompted to instead create a copy of that pilot.**
 
 ## Via Vault Code (COMP/CON v2.2)
 If you are still using the [old version of COMP/CON (v2.2.38)](https://compcon-old.netlify.app/#/), follow these steps:
