@@ -1,9 +1,9 @@
 Please check these sub pages for the topic(s) relevant to you:
-* [Lancer Content Packs (including NPCs)](https://github.com/massif-press/compcon/wiki/FAQ:-Lancer-Content-Packs-(LCPs))
-* [Sharing Pilots](https://github.com/massif-press/compcon/wiki/FAQ:-How-do-I-share-my-pilot(s)%3F)
-* [Expansion Content (Manna, Exotics, Eidolons, Bonds)](https://github.com/massif-press/compcon/wiki/FAQ:-Expansion-Content)
-* [Homebrew Content](https://github.com/massif-press/compcon/wiki/FAQ:-Homebrew-Content)
-* [Troubleshooting](https://github.com/massif-press/compcon/wiki/FAQ:-Troubleshooting)
+* [[Lancer Content Packs (including NPCs)|FAQ: Lancer Content Packs (LCPs)]]
+* [[Sharing Pilots|FAQ: Sharing Pilots]]
+* [[Expansion Content (Manna, Exotics, Eidolons, Bonds)|FAQ: Expansion Content]]
+* [[Homebrew Content|FAQ: Homebrew Content]]
+* [[Troubleshooting|FAQ: Troubleshooting]]
 
 ## Do I need to pay to make a COMP/CON cloud account?
 Nope! As of June 1st, 2021 cloud accounts are free to create.
