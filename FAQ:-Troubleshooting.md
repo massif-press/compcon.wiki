@@ -6,7 +6,7 @@ Usually, COMP/CON automatically checks for updates and lets the user know when a
 4. Refresh the page.
 
 ### Mobile users on Chrome
-Navigate to the URL <chrome://serviceworker-internals> and unregister the Service Worker for compcon.app.
+Navigate to the URL `chrome://serviceworker-internals` and unregister the Service Worker for compcon.app.
 
 ### All other mobile users
 1. Ensure your pilot data is backed up either to a local .compcon backup or to the cloud. 
