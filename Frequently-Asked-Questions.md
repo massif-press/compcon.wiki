@@ -14,10 +14,4 @@ COMP/CON can be accessed through most mobile browsers. Although the mobile versi
 In addition, COMP/CON can be saved as a Progressive Web App to most mobile devices, as well as on desktops with browsers that support PWAs.
 
 ## I see a Roll20 import function, how do I use it?
-The importer on Roll20's side is not available yet.
-
-## Additional Help
-We're currently working on more help resources for COMP/CON, especially for new players and GMs. In the meantime, please stop by [the unofficial LANCER discord](https://discord.gg/rwcpzsU) (and specifically the #comp-con channel) if you have a question or comment for the developers.
-### I found something wrong! Or there's something I'd like to see added.
-There are links to the bug report and feature suggestion forms in CompCon's Menu -> Help.
-If you want to check what has already been submitted, check the [Issues Page](https://github.com/massif-press/compcon/issues).
+The importer on Roll20's side is not available yet.  For more information, check the \#lancer-vtt channel on the Pilot NET Discord.
