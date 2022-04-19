@@ -1,4 +1,4 @@
-## Via Share Code (COMP/CON v2.3+)
+## Via Share Code (COMP/CON v2.3+, requires account)
 If you and another user each have a COMP/CON account, you can share read-only copy of a pilot with that user that tracks your updates as you save them to the cloud.
 
 ### Generating a Pilot Share Code
