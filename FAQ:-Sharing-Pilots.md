@@ -12,7 +12,7 @@ If you and another user each have a COMP/CON account, you can share read-only co
 
 ![image](https://user-images.githubusercontent.com/44978587/163881041-1d3abe6f-4631-44a4-80a7-02a62b59d287.png)
 
-5. Once the 6-digit code is generated, copy it and send it to your desired recipients. This code will last for 90 days, after which a new code will need to be generated and shared again. 
+5. Once the 6-digit code is generated, copy it and send it to your desired recipients. This code will last for 90 days, after which the code will need to be extended or regenerated to continue use.
 
 ![image](https://user-images.githubusercontent.com/44978587/163881617-0db26056-29c9-4b19-82a2-4e9da539b217.png)
 
