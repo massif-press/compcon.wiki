@@ -1,3 +1,6 @@
+# COMP/CON doesn’t seem to be working properly!
+Consider whitelisting `compcon.app` in your adblocker or similar browser extensions that affect what content can load on a webpage. If this doesn’t solve your issue, please check the other troubleshooting questions for additional guidance. 
+
 # How do I update to the latest version?
 Usually, COMP/CON automatically checks for updates and lets the user know when an update is available.  However, on some older versions of COMP/CON (v2.2.35 in particular), COMP/CON becomes "stuck" and cannot update to the latest version.  This is due to an old Service Worker issue from an older version of COMP/CON.  Do the following steps:
 1. Open up your browser's devtools (ctrl+shift+i).
