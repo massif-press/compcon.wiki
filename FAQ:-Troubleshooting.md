@@ -1,4 +1,4 @@
-# COMP/CON doesn’t seem to be working properly!
+# COMP/CON seems to be missing images or icons!
 Consider whitelisting `compcon.app` in your adblocker or similar browser extensions that affect what content can load on a webpage. If this doesn’t solve your issue, please check the other troubleshooting questions for additional guidance. 
 
 # How do I update to the latest version?
