@@ -72,6 +72,9 @@ COMP/CON supports exporting and importing data files for a given pilot.  This me
 ## Roll20 Import?
 The importer on Roll20's side is not available yet.  For more information, check the \#lancer-vtt channel on the Pilot NET Discord.
 
+## FoundryVTT Support
+Please refer to the [Lancer for FoundryVTT Wiki](https://github.com/Eranziel/foundryvtt-lancer/wiki) for any questions you may have about sharing pilots to FoundryVTT. 
+
 ## Via Vault Code (Outdated, COMP/CON v2.2)
 If you are still using the [old version of COMP/CON (v2.2.38)](https://compcon-old.netlify.app/#/), follow these steps:
 1. Double check that both you and your GM are using the same LCP versions for any content your pilot uses. 
