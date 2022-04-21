@@ -38,7 +38,7 @@ If you and another user each have a COMP/CON account, you can share read-only co
 
 ![image](https://user-images.githubusercontent.com/44978587/163881653-36df434e-8bcf-4dcf-a6bf-466c3157f67b.png)
 
-4. You will have an option to either import the Pilot as an editable copy tied to your account, or as **read-only** remote Pilot tied to the original owner’s account (which will track the owner’s changes to the Pilot). 
+4. You will have an option to either import the Pilot as an editable copy tied to your account, or as **read-only** remote Pilot tied to the original owner’s account (which will track the owner’s changes to the Pilot). **NOTE: At this time, remote Pilots are only saved LOCALLY and are NOT stored on the cloud. If you use COMP/CON on a different browser or reset your local data, you will need to reimport the remote Pilots.**
 
 ![image](https://user-images.githubusercontent.com/44978587/163881730-de33a953-7b75-46ce-b227-3a199df391c8.png)
 
