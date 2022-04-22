@@ -4,7 +4,7 @@ Consider whitelisting `compcon.app` in your adblocker or similar browser extensi
 # I can't log in/resend my verification code/reset my password!
 If you created a COMP/CON account prior to March 30, 2022, your COMP/CON username may be case-sensitive (especially if you created your account while using a mobile device). If this is the case, try logging in with the first letter of your email address capitalized.  
 
-To prevent future headaches, it is recommended to migrate your content to an account with an all-lowercase username.  Accounts created after March 30, 2022 have all-lowercase, case-insensitive usernames.
+To prevent future headaches regarding username capitalization, it is recommended to migrate your account's content to an account with an all-lowercase username.  Accounts created after March 30, 2022 have all-lowercase, case-insensitive usernames.
 
 # How do I update to the latest version?
 Usually, COMP/CON automatically checks for updates and lets the user know when an update is available.  However, on some older versions of COMP/CON (v2.2.35 in particular), COMP/CON becomes "stuck" and cannot update to the latest version.  This is due to an old Service Worker issue from an older version of COMP/CON.  Do the following steps:
