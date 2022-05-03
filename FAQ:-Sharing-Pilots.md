@@ -15,9 +15,9 @@ If you and another user each have a COMP/CON account, you can share read-only co
 ### Generating a Pilot Share Code
 1. Create and log into a COMP/CON account if you haven’t already. 
 2. Enter Pilot Management for the Pilot you wish to share. 
-3. In the navbar at the bottom of the screen, there should be an curved arrow icon to the right of the navbar’s divider. Click the arrow icon. **NOTE: If you can’t see the icon, try whitelisting `compcon.app` in your Adblocker or similar browser extensions. The space should still be clickable even if the icon is invisible.**
+3. In the navbar at the bottom of the screen, there should be a `{…}` icon to the right of the navbar’s divider. Click this icon. **NOTE: If you can’t see the icon, try whitelisting `compcon.app` in your Adblocker or similar browser extensions. The space should still be clickable even if the icon is invisible.**
 
-![image](https://user-images.githubusercontent.com/44978587/163881008-f1e6f157-9a6d-408c-ad5f-493d49702497.png)
+![image](https://user-images.githubusercontent.com/44978587/166488903-2892d504-c731-4d90-91d7-94a685f503cd.png)
 
 4. If this pilot does not yet have a code, click “generate code”. Wait for the code to be generated.
 
