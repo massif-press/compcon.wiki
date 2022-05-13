@@ -13,7 +13,7 @@ COMP/CON can be accessed through most mobile browsers. Although the mobile versi
 
 In addition, COMP/CON can be saved as a Progressive Web App to most mobile devices, as well as on desktops with browsers that support PWAs.
 
-## I'm a COMP/CON power user. How can I make pilots more quickly?
+## I'm a COMP/CON power user. Is there a faster way to make a new pilot?
 From COMP/CON's main page, navigate to "Options".  Under "Advanced Options, click "Enable quick pilot creation and level-up."  This will allow you to skip most of the required steps of creating a new pilot.  **This setting is recommended for experienced players only.** New players are recommended to either select a prebuilt template or follow the pilot creation wizard to become more acclimated with the rules.
 
 ![image](https://user-images.githubusercontent.com/44978587/163248602-be3c5b65-5eb6-4304-bace-729d19721788.png)
