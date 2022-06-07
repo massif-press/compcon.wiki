@@ -1,3 +1,6 @@
+# COMP/CON doesn't seem to be working properly!
+You're in the right place! Before anything else, _**please check that your COMP/CON version is 2.3.0 or higher**_ (you can find this on the main page of COMP/CON). If COMP/CON is on a version older than 2.3.0, please follow the [steps below](#how-do-i-update-to-the-latest-version) to update to the latest version of COMP/CON. If you are on the latest version of COMP/CON and your issue persists, please check the entries below for additional help.
+
 # COMP/CON seems to be missing images or icons!
 Consider whitelisting `compcon.app` in your adblocker or similar browser extensions that affect what content can load on a webpage. If this doesn’t solve your issue, please check the other troubleshooting questions for additional guidance. 
 
