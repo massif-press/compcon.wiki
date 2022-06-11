@@ -5,7 +5,7 @@ You're in the right place! Before anything else, _**please check that your COMP/
 Consider whitelisting `compcon.app` in your adblocker or similar browser extensions that affect what content can load on a webpage. If this doesn’t solve your issue, please check the other troubleshooting questions for additional guidance. 
 
 # I can't log in/resend my verification code/reset my password!
-If you created a COMP/CON account prior to March 30, 2022, your COMP/CON username may be case-sensitive (especially if you created your account while using a mobile device). If this is the case, try logging in with the first letter of your email address capitalized.  
+If you created a COMP/CON account prior to March 30, 2022, your COMP/CON username may be case-sensitive (especially if you created your account while using a mobile device). If this is the case, try logging in with the first letter of your email address capitalized (e.g. `name@mail.com` should be `Name@mail.com`).
 
 To prevent future headaches regarding username capitalization, it is recommended to migrate your account's content to an account with an all-lowercase username.  Accounts created after March 30, 2022 have all-lowercase, case-insensitive usernames.
 
