@@ -9,7 +9,7 @@ If you created a COMP/CON account prior to March 30, 2022, your COMP/CON usernam
 
 To prevent future headaches regarding username capitalization, it is recommended to migrate your account's content to an account with an all-lowercase username.  Accounts created after March 30, 2022 have all-lowercase, case-insensitive usernames.
 
-# How do I update to the latest version?
+# COMP/CON is stuck on an older version than 2.3.0! How do I update to the latest version?
 Usually, COMP/CON automatically checks for updates and lets the user know when an update is available.  However, on some older versions of COMP/CON (v2.2.35 in particular), COMP/CON becomes "stuck" and cannot update to the latest version.  This is due to an old Service Worker issue from an older version of COMP/CON.  Do the following steps:
 1. Open up your browser's devtools (ctrl+shift+i).
 2. Navigate to the Application Tab -> Service Workers.
