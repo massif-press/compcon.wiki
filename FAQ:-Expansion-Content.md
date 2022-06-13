@@ -9,7 +9,7 @@ Not currently, though they are planned to be incorporated in a future NPC update
 ## Are KTB Bonds available in COMP/CON?
 They are! Please make sure to be on COMP/CON version 2.3 and above, then install the Karrakin Trade Baronies LCP. If Bonds are not showing up, try **uninstalling and reinstalling** the KTB LCP. 
 
-**NOTE: Toggling the LCP off and on is simply hiding and showing the content. It is _NOT_ uninstalling and reinstalling the LCP.**
+**NOTE: Toggling the LCP off and on is simply hiding and showing the content. It is _NOT_ the same as uninstalling and reinstalling the LCP.**
 
 If you are having trouble updating COMP/CON to version 2.3+, please refer to the relevant [[troubleshooting page|FAQ: Troubleshooting#how-do-i-update-to-the-latest-version]] for instructions on how to update.
 
