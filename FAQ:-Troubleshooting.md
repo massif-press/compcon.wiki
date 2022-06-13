@@ -24,6 +24,11 @@ Navigate to the URL `chrome://serviceworker-internals` and unregister the Servic
 2. Clear your browser data for compcon.app. 
 3. Reload compcon.app and sign in again, and you should be on the latest version. 
 
+# COMP/CON gives me a long error mentioning “someMutation”; what does this mean?
+Check the amount LCP content you have installed, as well as number of pilots, NPCs, and encounters. You may have run out of local memory on your browser for storing that data. 
+
+COMP/CON relies on your browser’s Local Storage to stash and deliver content while you are logged out or offline. Local Storage can only hold so much data at a time. If you find that you have a lot of content installed, try installing COMP/CON as a Progressive Web App (PWA) through a browser that supports it (e.g. Chrome, Edge), as a PWA can manage a larger amount of data within its Local Storage. 
+
 # My pilots are missing/My stuff is gone!
 Before you panic, check the following information:
 
