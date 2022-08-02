@@ -70,7 +70,7 @@ COMP/CON supports exporting and importing data files for a given pilot.  This me
 **NOTE: If you already have a pilot with the same unique ID as the pilot you are importing, you will be prompted to instead create a copy of that pilot.**
 
 ## Roll20 Import?
-The importer on Roll20's side is not available yet.  For more information, check the \#lancer-vtt channel on the Pilot NET Discord.
+Roll20 does not support imports from COMP/CON at this time.  For more information, check the \#lancer-vtt channel on the Pilot NET Discord.
 
 ## FoundryVTT Support
 Please refer to the [Lancer for FoundryVTT Wiki](https://github.com/Eranziel/foundryvtt-lancer/wiki) for any questions you may have about sharing pilots to FoundryVTT. 
