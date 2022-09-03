@@ -26,13 +26,6 @@
   * [Data Structure Documentation](#data-structure-documentation)
   * [I have another question about homebrew!](#i-have-another-question-about-homebrew)
 
-Please check these sub pages for the topic(s) relevant to you:
-* [[Lancer Content Packs (including NPCs)|FAQ Lancer Content Packs (LCPs)]]
-* [[Sharing Pilots|FAQ Sharing Pilots]]
-* [[Expansion Content (Manna, Exotics, Eidolons, Bonds)|FAQ Expansion Content]]
-* [[Homebrew Content|FAQ Homebrew Content]]
-* [[Troubleshooting Issues|Troubleshooting Issues]]
-
 # General FAQs
 
 ## Do I need to pay to make a COMP/CON cloud account?
@@ -245,6 +238,6 @@ If, for whatever reason, you wish to create an LCP for a version of COMP/CON old
 [Back to Table of Contents](#table-of-contents)
 
 ## I have another question about homebrew!
-Please make sure that it's not answered by the wiki article linked above - if it isn't, ask on PilotNET's \#compcon-homebrew channel.
+Please make sure that it's not answered by the wiki article linked above - if it isn't, ask in the \#compcon-homebrew channel on the [Pilot NET Discord](https://discord.gg/rwcpzsU).
 
 [Back to Table of Contents](#table-of-contents) 
