@@ -9,6 +9,7 @@
 - [COMP/CON in the Browser](https://compcon.app)
 - [Download COMP/CON](https://beeftime.itch.io/compcon)
 - [[Frequently Asked Questions]]
+- [[Troubleshooting Issues]]
 - [Changelog](https://github.com/massif-press/compcon/blob/master/CHANGELOG.md)
 - [Project Roadmap](https://github.com/massif-press/compcon/milestones)
 - [Report a Bug/Suggest a Feature](https://forms.gle/pj6o8BzxCe4xGQ5M7)
