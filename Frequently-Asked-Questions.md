@@ -54,7 +54,7 @@ We're following the free/paid demarcation of the LANCER corebook, so NPC data is
 
 To get the data file that contains the NPC classes:
 1. Purchase the [Lancer Core Rulebook](https://massif-press.itch.io/corebook-pdf) from the itch.io storefront.
-    - If you already own the book and are logged in to the associated Itch account, you should see a "Download" button at the top of the page that will take you to the downloads page for the book. 
+    - If you already own the book and are logged in to the associated itch.io account, you should see a "Download" button at the top of the page that will take you to the downloads page for the book. 
     - If you bought Lancer (digital or physical!) and don't have access to this itch.io download, please contact massifpress@gmail.com or ask in the `#lancer-general` channel on the [Pilot NET Discord](https://discord.gg/rwcpzsU).
 2. Download the `.lcp` file "LANCER NPC data for COMP/CON".
 3. Navigate to compcon.app and **load the NPC data into the app through "Content Manager" -> "Install Content" in the main menu.**
