@@ -91,7 +91,7 @@ In the COMP/CON main menu, navigate to "Content Manager" -> "Install Content" to
 ## Via Statblock
 1. Navigate to the Pilot Roster. Click on the "Gear" icon for the pilot of which you want a statblock.
 2. Click on "Generate Statblock".
-3. You can optionally include the pilot's mech, create a compact & mech-focused statblock, or add emojis from the Pilot NET Discord.
+3. You can optionally include the pilot's mech, create a compact & mech-focused statblock, or add emojis from the [Pilot NET Discord](https://discord.gg/rwcpzsU).
 4. When satisfied, select the contents of the statblock and copy them to your clipboard (ctrl+C or right click -> Copy).
 
 GIF Example from NordicNinja on Pilot NET:
@@ -164,7 +164,7 @@ COMP/CON supports exporting and importing data files for a given pilot.  This me
 [Back to Table of Contents](#table-of-contents)
 
 ## Roll20 Import?
-Roll20 does not support imports from COMP/CON at this time.  For more information, check the \#lancer-vtt channel on the Pilot NET Discord.
+Roll20 does not support imports from COMP/CON at this time.  For more information, check the \#lancer-vtt channel on the [Pilot NET Discord](https://discord.gg/rwcpzsU).
 
 [Back to Table of Contents](#table-of-contents)
 
