@@ -206,7 +206,7 @@ They are! Please make sure to be on COMP/CON version 2.3 and above, then install
 
 **NOTE: Toggling the LCP off and on is simply hiding and showing the content. It is _NOT_ the same as uninstalling and reinstalling the LCP.**
 
-If you are having trouble updating COMP/CON to version 2.3+, please refer to the relevant [[troubleshooting page|FAQ: Troubleshooting#how-do-i-update-to-the-latest-version]] for instructions on how to update.
+If you are having trouble updating COMP/CON to version 2.3+, please refer to the relevant [[troubleshooting page|Troubleshooting-Issues#compcon-is-stuck-on-an-older-version-than-230-how-do-i-update-to-the-latest-version]] for instructions on how to update.
 
 [Back to Table of Contents](#table-of-contents)
 
