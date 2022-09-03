@@ -55,7 +55,7 @@ We're following the free/paid demarcation of the LANCER corebook, so NPC data is
 To get the data file that contains the NPC classes:
 1. Purchase the [Lancer Core Rulebook](https://massif-press.itch.io/corebook-pdf) from the itch.io storefront.
     - If you already own the book and are logged in to the associated Itch account, you should see a "Download" button at the top of the page that will take you to the downloads page for the book. 
-    - If you bought Lancer (digital or physical!) and don't have access to this Itch download, please contact massifpress@gmail.com or ask in the `\#lancer-general` channel on the [Pilot NET Discord](https://discord.gg/rwcpzsU).
+    - If you bought Lancer (digital or physical!) and don't have access to this Itch download, please contact massifpress@gmail.com or ask in the `#lancer-general` channel on the [Pilot NET Discord](https://discord.gg/rwcpzsU).
 2. Download the `.lcp` file "LANCER NPC data for COMP/CON".
 3. Navigate to compcon.app and **load the NPC data into the app through "Content Manager" -> "Install Content" in the main menu.**
 
@@ -157,7 +157,7 @@ COMP/CON supports exporting and importing data files for a given pilot.  This me
 [Back to Table of Contents](#table-of-contents)
 
 ## Roll20 Import?
-Roll20 does not support imports from COMP/CON at this time.  For more information, check the `\#lancer-vtt channel` on the [Pilot NET Discord](https://discord.gg/rwcpzsU).
+Roll20 does not support imports from COMP/CON at this time.  For more information, check the `#lancer-vtt` channel on the [Pilot NET Discord](https://discord.gg/rwcpzsU).
 
 [Back to Table of Contents](#table-of-contents)
 
@@ -238,6 +238,6 @@ If, for whatever reason, you wish to create an LCP for a version of COMP/CON old
 [Back to Table of Contents](#table-of-contents)
 
 ## I have another question about homebrew!
-Please make sure that it's not answered by the wiki article linked above - if it isn't, ask in the `\#compcon-homebrew` channel on the [Pilot NET Discord](https://discord.gg/rwcpzsU).
+Please make sure that it's not answered by the wiki article linked above - if it isn't, ask in the `#compcon-homebrew` channel on the [Pilot NET Discord](https://discord.gg/rwcpzsU).
 
 [Back to Table of Contents](#table-of-contents) 
