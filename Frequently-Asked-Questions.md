@@ -3,10 +3,28 @@
 ## Table of Contents
 
 * [General FAQs](#general-faqs)
+  * [Do I need to pay to make a COMP/CON cloud account?](#do-i-need-to-pay-to-make-a-compcon-cloud-account)
+  * [Is COMP/CON available on mobile devices?](#is-compcon-available-on-mobile-devices)
+  * [I'm a COMP/CON power user. Is there a faster way to make a new pilot?](#im-a-compcon-power-user-is-there-a-faster-way-to-make-a-new-pilot)
 * [Lancer Content Packs (LCPs)](#lancer-content-packs-lcps)
+  * [Where do I get the NPC data?](#where-do-i-get-the-npc-data)
+  * [How do I add content from Lancer expansions to COMP/CON?](#how-do-i-add-content-from-lancer-expansions-to-compcon)
 * [Sharing Pilots](#sharing-pilots)
+  * [Via Statblock](#via-statblock)
+  * [Via Share Code (COMP/CON v2.3+, requires account)](#via-share-code-compcon-v23-requires-account)
+  * [Via File Import](#via-file-import)
+  * [Roll20 Import?](#roll20-import)
+  * [Via Vault Code (Outdated, COMP/CON v2.2)](#via-vault-code-outdated-compcon-v22)
 * [Expansion Content (Manna, Exotics, Eidolons, Bonds)](#expansion-content-manna-exotics-eidolons-bonds)
+  * [Is the Long Rim Manna system available in COMP/CON?](#is-the-long-rim-manna-system-available-in-compcon)
+  * [Are Eidolons available in COMP/CON?](#are-eidolons-available-in-compcon)
+  * [Are KTB Bonds available in COMP/CON?](#are-ktb-bonds-available-in-compcon)
+  * [How do I add an Exotic Item to my Pilot?](#how-do-i-add-an-exotic-item-to-my-pilot)
+  * [What if I'm a GM who wants to control which Exotic items my players can see?](#what-if-im-a-gm-who-wants-to-control-which-exotic-items-my-players-can-see)
 * [Homebrew Content](#homebrew-content)
+  * [COMP/CON LCP Editor](#compcon-lcp-editor)
+  * [Data Structure Documentation](#data-structure-documentation)
+  * [I have another question about homebrew!](#i-have-another-question-about-homebrew)
 
 Please check these sub pages for the topic(s) relevant to you:
 * [[Lancer Content Packs (including NPCs)|FAQ Lancer Content Packs (LCPs)]]
