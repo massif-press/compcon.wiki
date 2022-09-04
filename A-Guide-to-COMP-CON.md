@@ -6,7 +6,7 @@ This guide covers the web-based version of COMP/CON, located at https://compcon.
 
 # Guide Parts
 
-* Getting Started <== You are Here
+* Overview and Getting Started <== You are Here
 * Creating a Pilot (TBC)
 * Creating a Mech (TBC)
 
