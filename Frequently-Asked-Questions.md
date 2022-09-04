@@ -1,6 +1,4 @@
-# Frequently Asked Questions (FAQs)
-
-## Table of Contents
+# Table of Contents
 
 * [General FAQs](#general-faqs)
   * [Do I need to pay to make a COMP/CON cloud account?](#do-i-need-to-pay-to-make-a-compcon-cloud-account)
