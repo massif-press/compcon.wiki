@@ -4,7 +4,7 @@ This guide serves as an overview of the features within COMP/CON, and how to use
 
 This guide covers the web-based version of COMP/CON, located at https://compcon.app/.  There may be differences in the desktop version that are not noted in this guide.
 
-# Guide Parts
+# Guide Sections
 
 * Overview and Getting Started <== You are Here
 * Creating a Pilot (TBC)
