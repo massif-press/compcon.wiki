@@ -10,10 +10,19 @@ This guide covers the web-based version of COMP/CON, located at https://compcon.
 * Creating a Pilot (TBC)
 * Creating a Mech (TBC)
 
-# Table of Contents
+# Conventions in this Guide
+
+All buttons will be indicated using the `[Button]` nomenclature.
+
+*NOTE* will indicate something that you may want to take note of related to the feature or task being described.
+
+**IMPORTANT** will indicate something that you should or must pay attention to, or else the feature or task may not work correctly, or you may lose data if the instructions are not closely followed.
+
+# Overview and Getting Started - Table of Contents
 
 * [What is COMP/CON](#what-is-compcon)
 * [Overview of COMP/CON](#overview-of-compcon)
+* [Creating an Account](#creating-an-account)
 
 # What is COMP/CON
 
@@ -73,3 +82,13 @@ And finally, along the bottom are the following options:
 * Credits - People who created LANCER, COMP/CON, and lists of other contributors or Patreon members
 * Help - A list of resources with regards to COMP/CON, including this wiki.
 * Support this Project - A link to the Patreon page where you can offer financial support to the COMP/CON project.
+
+# Creating an Account
+
+To create an account, click on the `[Log In]` button in the lower left hand corner of the start screen.
+
+Once there, fill out an email address and password, then click the `[Create Account]` button.
+
+![Screen Shot 2022-09-05 at 16 22 46-fullpage](https://user-images.githubusercontent.com/5232936/188534015-12458661-5985-407c-9d61-0b23942218e1.png)
+
+*NOTE* Be sure to keep track of the email address you used, as it will be used to recover your account password should you forget it!
