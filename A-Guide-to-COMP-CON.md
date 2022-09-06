@@ -14,6 +14,8 @@ This guide covers the web-based version of COMP/CON, located at https://compcon.
 
 All buttons will be indicated using the `[Button]` nomenclature.
 
+All link words will be indicated using the `"link name"` nomenclature.
+
 *NOTE* will indicate something that you may want to take note of related to the feature or task being described.
 
 **IMPORTANT** will indicate something that you should or must pay attention to, or else the feature or task may not work correctly, or you may lose data if the instructions are not closely followed.
@@ -21,7 +23,7 @@ All buttons will be indicated using the `[Button]` nomenclature.
 # Overview and Getting Started - Table of Contents
 
 * [What is COMP/CON](#what-is-compcon)
-* [Overview of COMP/CON](#overview-of-compcon)
+* [The home page of COMP/CON](#the-home-page-of-compcon)
 * [Creating an Account](#creating-an-account)
 
 # What is COMP/CON
@@ -50,11 +52,11 @@ You can access COMP/CON at https://compcon.app/, or by downloading the standalon
 
 A free version of the core rules, minus GM content and information about the setting of the game, is available at https://massif-press.itch.io/corebook-pdf-free.  It is recommended to have on hand as it contains more thorough information on how the game is played that is not available within COMP/CON.  A full version of the rulebook including NPC creation, how to run the game, and world building info for GMs is available at https://massif-press.itch.io/corebook-pdf.  This too will include information helpful to GMs that is not available in COMP/CON.
 
-# Overview of COMP/CON
+# The Home Page of COMP/CON
 
 First, head over to https://compcon.app/ in a separate browser tab or window.
 
-The starting screen of COMP/CON looks something like this:
+The home page of COMP/CON looks something like this:
 
 ![Screen Shot 2022-09-03 at 15 08 57-fullpage](https://user-images.githubusercontent.com/5232936/188292883-b1224ea9-acaf-4451-9621-406ad61e7bb9.png)
 
@@ -62,26 +64,26 @@ In the upper left you can see the version number of COMP/CON that is running.  I
 
 In the upper right are two buttons:
 
-* Check for Updates - This will query the server and tell COMP/CON to download any updates.  Be sure to read instructions thoroughly, as it may tell you that you need to undergo extra steps.
-* View Changelog - Shows you a list of the recent changes made to COMP/CON
+* `[Check for Updates]` - This will query the server and tell COMP/CON to download any updates.  Be sure to read instructions thoroughly, as it may tell you that you need to undergo extra steps.
+* `[View Changelog]` - Shows you a list of the recent changes made to COMP/CON
 
 On the left side are listed the following sections:
 
-* Compendium - A database of the LANCER frames, equipment, and rules.
-* Pilot Roster - Create and manage pilots and their mechs, print character sheets, and enable active play mode.
-* Encounter Toolkit - Build and manage NPCs and encounters, and run missions with NPCs and pilots.
-* Content Manager - Manage and create COMP/CON expansion data; this is where you upload any `.lcp` files you may have.
+* `[Compendium]` - A database of the LANCER frames, equipment, and rules.
+* `[Pilot Roster]` - Create and manage pilots and their mechs, print character sheets, and enable active play mode.
+* `[Encounter Toolkit]` - Build and manage NPCs and encounters, and run missions with NPCs and pilots.
+* `[Content Manager]` - Manage and create COMP/CON expansion data; this is where you upload any `.lcp` files you may have.
 
 And finally, along the bottom are the following options:
 
-* Log In - Allows you to log in or create an account for COMP/CON.  This is recommended, as it allows you to save your content to the cloud and access it elsewhere.
-* Create Data Backup - Exports all data that you have created in COMP/CON such as pilots, mechs, encounters, NPCs, and so forth to your computer.  Saves as a `.compcon` file.
-* Load Data Backup - Allows you to load a previously created `.compcon` backup.
-* Options - Allows you to change and update various options in COMP/CON.
-* About - About the COMP/CON application.
-* Credits - People who created LANCER, COMP/CON, and lists of other contributors or Patreon members
-* Help - A list of resources with regards to COMP/CON, including this wiki.
-* Support this Project - A link to the Patreon page where you can offer financial support to the COMP/CON project.
+* `[Log In]` - Allows you to log in or create an account for COMP/CON.  This is recommended, as it allows you to save your content to the cloud and access it elsewhere.
+* `[Create Data Backup]` - Exports all data that you have created in COMP/CON such as pilots, mechs, encounters, NPCs, and so forth to your computer.  Saves as a `.compcon` file.
+* `[Load Data Backup]` - Allows you to load a previously created `.compcon` backup.
+* `"Options"` - Allows you to change and update various options in COMP/CON.
+* `"About"` - About the COMP/CON application.
+* `"Credits"` - People who created LANCER, COMP/CON, and lists of other contributors or Patreon members
+* `"Help"` - A list of resources with regards to COMP/CON, including this wiki.
+* `"Support this Project"` - A link to the Patreon page where you can offer financial support to the COMP/CON project.
 
 # Creating an Account
 
