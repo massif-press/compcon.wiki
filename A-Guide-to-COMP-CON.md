@@ -7,8 +7,15 @@ This guide covers the web-based version of COMP/CON, located at https://compcon.
 # Guide Sections
 
 * Overview and Getting Started <== You are Here
-* Creating a Pilot (TBC)
-* Creating a Mech (TBC)
+* Compendium (TBC)
+* Pilot Roster (TBC)
+  * Creating a Pilot (TBC)
+  * Creating a Mech (TBC)
+* Encounter Toolkit (TBC)
+  * Creating NPCs (TBC)
+  * Creating Encounters (TBC)
+  * Running Missions (TBC)
+* Content Manager (TBC)
 
 # Conventions in this Guide
 
@@ -24,6 +31,7 @@ All link words will be indicated using the `"link name"` nomenclature.
 
 * [What is COMP/CON](#what-is-compcon)
 * [The home page of COMP/CON](#the-home-page-of-compcon)
+* [Navigating around COMP/CON](#navigating-around-compcon)
 * [Creating an Account](#creating-an-account)
 
 # What is COMP/CON
@@ -84,6 +92,19 @@ And finally, along the bottom are the following options:
 * `"Credits"` - People who created LANCER, COMP/CON, and lists of other contributors or Patreon members
 * `"Help"` - A list of resources with regards to COMP/CON, including this wiki.
 * `"Support this Project"` - A link to the Patreon page where you can offer financial support to the COMP/CON project.
+
+# Navigating around COMP/CON
+
+When you enter any of the three major sections of COMP/CON (Compendium, Pilot Roster, and Encounter Toolkit), the main screen will change and the top menu bar will have a different navigation available.
+
+![menu](https://user-images.githubusercontent.com/5232936/189501963-28aae44f-6431-44bb-89da-0fcc104d1f76.jpg)
+
+In the upper left corner will be the following options:
+
+* Backward - Navigates back in your browsing history.  Will eventually return you to the Home Page.
+* Forward - Navigates forward in your browsing history until you reach the most recently visited page.
+* Home - Returns you to the Home Page of COMP/CON.
+* Bookmark - Takes you to the home page of the section you are currently in.
 
 # Creating an Account
 
