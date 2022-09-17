@@ -4,8 +4,8 @@ The Compendium contains information useful to both players and GMs, and may be f
 
 # Table of Contents
 
-* Overview
-* Sections (left-to-right, top-to-bottom)
+* [Overview](#overview)
+* [Sections](#sections) (left-to-right, top-to-bottom)
   * Manufacturers, Licenses, Core Bonuses
   * Frames, Mech Weapons, Mech Systems
   * Pilot Gear, Backgrounds, Skill Triggers
@@ -14,3 +14,39 @@ The Compendium contains information useful to both players and GMs, and may be f
   * Action Economy, Equipment Tags, Reference
   * Glossary
   
+# Overview
+
+While not a complete substitute for the PDF or physical LANCER rule book, the Compendium contains a compressed version all of the major information either the player or GM might need to run a game.
+
+## Compendium Home Page
+
+The Compendium home page is pictured here:
+
+![Screen Shot 2022-09-16 at 18 06 24-fullpage](https://user-images.githubusercontent.com/5232936/190839914-a007c1cc-0d08-417e-8250-34968a9a2af3.png)
+
+It consists of the main toolbar across the top.
+
+In the left side of the toolbar are the [navigation links](https://github.com/massif-press/compcon/wiki/A-Guide-to-COMP-CON#navigating-around-compcon)
+
+In the right side of the tool bar are buttons and links to:
+* The `[Encounter Toolkit]` section of COMP/CON
+* The `[Pilot Roster]` section of COMP/CON
+* The general `(?)` Help & FAQ
+* A drop-down menu with access to `"Manage Content"`, `"Options"`, `"About"`, `"Credits"`, `"Help"`, and `"Support COMP/CON"`
+
+Beneath this is the search bar, where you can type in a search term to look for content within the Compendium.
+
+*NOTE* The search bar does not do a full text glossing of the entirety of the content in the Compendium; instead it looks for topic headers.  It also does not search every single section within the Compendium; for example, it will not return results from Talents or Core Bonuses.
+
+In the main area underneath the search bar are the buttons to each section of the Compendium, which will be discussed below.
+
+# Sections
+
+Each of the individual sections of the Compendium cover their relevant topics.  Different sections fall under one of the following layouts for ease of browsing within that section:
+
+* Sidebar - This section has a left hand sidebar with all available options listed; the sidebar may be scrollable.  Clicking on an item displays it on the right side
+* Block - Lists all of the content in a block layout, typically organized into one or more columns.  Some content may be clicked on for additional information in a modal window.
+* Multiview - Allows you to change the way the content is listed from a sidebar view, a tabled view, or a block view.  The tabled view may offer filters or searching for refined results.
+* Other - Some layouts do not cleanly fall under any of the above, or may be a combination of them.
+
+Each of the sections listed below will include a general description of their content and layout.
