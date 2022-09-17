@@ -16,7 +16,7 @@ The Compendium contains information useful to both players and GMs, and may be f
   
 # Overview
 
-While not a complete substitute for the PDF or physical LANCER rule book, the Compendium contains a compressed version all of the major information either the player or GM might need to run a game.
+While not a complete substitute for the PDF or physical LANCER rule book, the Compendium contains a compressed version with most of the major information either the player or GM might need to run a game.  It does not include much in the way of flavor text or the majority of the content in the GMs section of the rule book.
 
 ## Compendium Home Page
 
@@ -50,3 +50,41 @@ Each of the individual sections of the Compendium cover their relevant topics.  
 * Other - Some layouts do not cleanly fall under any of the above, or may be a combination of them.
 
 Each of the sections listed below will include a general description of their content and layout.
+
+## Manufacturers
+
+## Licenses
+
+## Core Bonuses
+
+## Frames
+
+## Mech Weapons
+
+## Mech Systems
+
+## Pilot Gear
+
+## Backgrounds
+
+## Skill Triggers
+
+## Talents
+
+## NPC Classes
+
+## NPC Features
+
+## NPC Templates
+
+## Statuses & Conditions
+
+## Reserves
+
+## Action Economy
+
+## Equipment Tags
+
+## Reference
+
+## Glossary
