@@ -5,18 +5,37 @@ The Compendium contains information useful to both players and GMs, and may be f
 # Table of Contents
 
 * [Overview](#overview)
-* [Sections](#sections) (left-to-right, top-to-bottom)
-  * Manufacturers, Licenses, Core Bonuses
-  * Frames, Mech Weapons, Mech Systems
-  * Pilot Gear, Backgrounds, Skill Triggers
-  * Talents, NPC Classes, NPC Features
-  * NPC Templates, Statuses & Conditions, Reserves
-  * Action Economy, Equipment Tags, Reference
-  * Glossary
+  * [Compendium Home Page](#compendium-home-page)
+* [Sections](#sections)
+  * Manufacturers and Licenses, Frames, Weapons, and Systems
+    * [Manufacturers](#manufacturers)
+    * [Licenses](#licenses)
+    * [Core Bonuses](#core-bonuses)
+    * [Frames](#frames)
+    * [Mech Weapons](#mech-weapons)
+    * [Mech Systems](#mech-systems)
+  * Pilots, pilot skills, and gear
+    * [Pilot Gear](#pilot-gear)
+    * [Backgrounds](#backgrounds)
+    * [Skill Triggers](#skill-triggers)
+    * [Talents](#talents)
+  * NPC info for GMs
+    * [NPC Classes](#npc-classes)
+    * [NPC Features](#npc-features)
+    * [NPC Templates](#npc-templates)
+  * General LANCER mechanics and info
+    * [Statuses & Conditions](#statuses--conditions)
+    * [Reserves](#reserves)
+    * [Action Economy](#action-economy)
+    * [Equipment Tags](#equipment-tags)
+    * [Reference](#reference)
+    * [Glossary](#glossary)
   
 # Overview
 
 While not a complete substitute for the PDF or physical LANCER rule book, the Compendium contains a compressed version with most of the major information either the player or GM might need to run a game.  It does not include much in the way of flavor text or the majority of the content in the GMs section of the rule book.
+
+You do not need create a COMP/CON account to access or view content in the Compendium.
 
 ## Compendium Home Page
 
@@ -38,7 +57,7 @@ Beneath this is the search bar, where you can type in a search term to look for 
 
 *NOTE* The search bar does not do a full text glossing of the entirety of the content in the Compendium; instead it looks for topic headers.  It also does not search every single section within the Compendium; for example, it will not return results from Talents or Core Bonuses.
 
-In the main area underneath the search bar are the buttons to each section of the Compendium, which will be discussed below.
+In the main area underneath the search bar are the buttons to each section of the Compendium, which are discussed below.
 
 # Sections
 
@@ -53,7 +72,15 @@ Each of the sections listed below will include a general description of their co
 
 ## Manufacturers
 
+* Sidebar Layout
+
+This section lists all 5 major manufacturers in the game, with their history and background.  It is informational, and contains no game mechanics.
+
 ## Licenses
+
+* Block Layout
+
+Lists all of the manufacturers and their available frames.  Each frame's name can be clicked on expand a list with the frame info button in purple, and the three ranks of License Levels (LL) in that frame.  All buttons will open a modal window with the information pertaining to either that frame or to the specific skills or equipment that come with each License Level.
 
 ## Core Bonuses
 
