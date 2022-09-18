@@ -82,15 +82,15 @@ This section lists all 5 major manufacturers in the game, with their history and
 
 * Block Layout
 
-Lists all of the frames in alphabetical order available for each manufacturer, and the licenses associated with each specific frame.  Each frame's name can be clicked on expand a list with the frame info button in purple, and the three ranks of License Levels (LL) in that frame.
+Lists all of the frames in alphabetical order available for each manufacturer, and the licenses associated with each specific frame.  Each frame's name can be clicked on expand a list displaying the three ranks of License Levels (LL) in that frame, and the available skills or frame at each level.
 
 ![licenses_1](https://user-images.githubusercontent.com/5232936/190929444-95a1f6ee-a576-4470-a32d-864ac28168f3.png)
 
-The frame info button will display a modal window with full information from the [Frames](#frames) section listed later in this guide.
+The frame info button under Rank II will display a modal window with full information from the [Frames](#frames) section listed later in this guide.
 
 ![licenses_2](https://user-images.githubusercontent.com/5232936/190929473-43e3e009-332a-4389-8fce-39db1f5071ee.png)
 
-The License Level buttons will display a modal window with information about the specific weapons, systems, or weapon mods that come with each License Level.  Each of these items will contain stats on how it works in the game, applicable profile tags, and available actions.  See [Mech Weapons](#mech-weapons) or [Mech Systems](#mech-systems) for additional info on the modal window content.
+The remaining License Level buttons will display a modal window with information about the specific weapons, systems, or weapon mods that come with each License Level.  Each of these items will contain stats on how it works in the game, applicable profile tags, and available actions.  See [Mech Weapons](#mech-weapons) or [Mech Systems](#mech-systems) for additional info on the modal window content.
 
 ![licenses_3](https://user-images.githubusercontent.com/5232936/190929555-4d067732-5c37-4634-bc81-550345dc8783.png)
 
