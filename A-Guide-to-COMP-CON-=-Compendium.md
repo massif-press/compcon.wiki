@@ -76,21 +76,31 @@ Each of the sections listed below will include a general description of their co
 
 This section lists all 5 major manufacturers in the game, with their history and background.  It is informational, and contains no game mechanics.
 
+![Screen Shot 2022-09-18 at 11 50 58-fullpage](https://user-images.githubusercontent.com/5232936/190929392-18179614-04bb-436c-8d8b-c2a5e13a158e.png)
+
 ## Licenses
 
 * Block Layout
 
 Lists all of the frames in alphabetical order available for each manufacturer, and the licenses associated with each specific frame.  Each frame's name can be clicked on expand a list with the frame info button in purple, and the three ranks of License Levels (LL) in that frame.
 
+![licenses_1](https://user-images.githubusercontent.com/5232936/190929444-95a1f6ee-a576-4470-a32d-864ac28168f3.png)
+
 The frame info button will display a modal window with full information from the [Frames](#frames) section listed later in this guide.
 
-The License Level buttons will display a modal window with information about the specific weapons, systems, or weapon mods that come with each License Level.  Each of these items will contain stats on how it works in the game, applicable profile tags, and available actions.
+![licenses_2](https://user-images.githubusercontent.com/5232936/190929473-43e3e009-332a-4389-8fce-39db1f5071ee.png)
+
+The License Level buttons will display a modal window with information about the specific weapons, systems, or weapon mods that come with each License Level.  Each of these items will contain stats on how it works in the game, applicable profile tags, and available actions.  See [Mech Weapons](#mech-weapons) or [Mech Systems](#mech-systems) for additional info on the modal window content.
+
+![licenses_3](https://user-images.githubusercontent.com/5232936/190929555-4d067732-5c37-4634-bc81-550345dc8783.png)
 
 ## Core Bonuses
 
 * Sidebar Layout
 
 Lists all of the core bonuses in alphabetical order, grouped by manufacturer.  Each core bonus entry contains flavor text and game mechanics.
+
+![core_bonuses](https://user-images.githubusercontent.com/5232936/190929590-010ce5fc-1a20-4804-b77a-4c1dfa1ba43f.png)
 
 ## Frames
 
