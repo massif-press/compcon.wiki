@@ -65,7 +65,7 @@ Each of the individual sections of the Compendium cover their relevant topics.  
 
 * Sidebar - This section has a left hand sidebar with all available options listed; the sidebar may be scrollable.  Clicking on an item displays it on the right side
 * Block - Lists all of the content in a block layout, typically organized into one or more columns.  Some content may be clicked on for additional information in a modal window.
-* Multiview - Allows you to change the way the content is listed from a sidebar view, a tabled view, or a block view.  The tabled view may offer filters or searching for refined results.
+* Multiview - Allows you to change the way the content is listed from a sidebar view, a tabled view, or a block view.  The tabled view allows you to easily compare statistics about the information being displayed, and may also offer filters or searching for refined results.
 * Other - Some layouts do not cleanly fall under any of the above, or may be a combination of them.
 
 Each of the sections listed below will include a general description of their content and layout.
@@ -80,11 +80,41 @@ This section lists all 5 major manufacturers in the game, with their history and
 
 * Block Layout
 
-Lists all of the manufacturers and their available frames.  Each frame's name can be clicked on expand a list with the frame info button in purple, and the three ranks of License Levels (LL) in that frame.  All buttons will open a modal window with the information pertaining to either that frame or to the specific skills or equipment that come with each License Level.
+Lists all of the licenses available from the manufacturers, associated with their specific frame.  Each frame's name can be clicked on expand a list with the frame info button in purple, and the three ranks of License Levels (LL) in that frame.
+
+The frame info button will display a modal window with full information from the [Frames](#frames) section listed later in this guide.
+
+The License Level buttons will display a modal window with information about the specific weapons, systems, or weapon mods that come with each License Level.  Each of these items will contain stats on how it works in the game, applicable profile tags, and available actions.
 
 ## Core Bonuses
 
+* Sidebar Layout
+
+Lists all of the core bonuses available to each manufacturer, with flavor text and game mechanics.
+
 ## Frames
+
+* Multiview Layout
+
+Lists all the base information about each frame, including
+
+* Compendium Entry, the flavor text about the frame
+* Frame size
+* Combat profile (forthcoming content)
+* Frame gallery, showing images from the LANCER core rulebook
+* Base frame attributes, consisting of the stats for the frame
+* Frame traits
+* Available weapon mounts
+* Onboard core systems
+
+The tabled layout allows you to quickly compare the stats for all available frames.
+
+The filters in the table and block views allow you to select
+
+* Manufacturer of the frame
+* Role of the frame (Artillery, Balanced, Controller, Defender, Striker, or Support)
+* Availability of a specific mount type
+* Whether it is from a specific content pack
 
 ## Mech Weapons
 
