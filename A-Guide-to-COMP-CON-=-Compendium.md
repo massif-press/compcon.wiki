@@ -80,7 +80,7 @@ This section lists all 5 major manufacturers in the game, with their history and
 
 * Block Layout
 
-Lists all of the licenses available from the manufacturers, associated with their specific frame.  Each frame's name can be clicked on expand a list with the frame info button in purple, and the three ranks of License Levels (LL) in that frame.
+Lists all of the frames in alphabetical order available for each manufacturer, and the licenses associated with each specific frame.  Each frame's name can be clicked on expand a list with the frame info button in purple, and the three ranks of License Levels (LL) in that frame.
 
 The frame info button will display a modal window with full information from the [Frames](#frames) section listed later in this guide.
 
@@ -90,13 +90,13 @@ The License Level buttons will display a modal window with information about the
 
 * Sidebar Layout
 
-Lists all of the core bonuses available to each manufacturer, with flavor text and game mechanics.
+Lists all of the core bonuses in alphabetical order, grouped by manufacturer.  Each core bonus entry contains flavor text and game mechanics.
 
 ## Frames
 
 * Multiview Layout
 
-Lists all the base information about each frame, including
+Lists all of the frames in alphabetical order, grouped by manufacturer.  Each entry contains the base information that frame, including
 
 * Compendium Entry, the flavor text about the frame
 * Frame size
@@ -107,7 +107,7 @@ Lists all the base information about each frame, including
 * Available weapon mounts
 * Onboard core systems
 
-The tabled layout allows you to quickly compare the stats for all available frames.
+The tabled view allows you to quickly compare the stats for all available frames.
 
 The filters in the table and block views allow you to select
 
@@ -118,7 +118,52 @@ The filters in the table and block views allow you to select
 
 ## Mech Weapons
 
+* Multiview Layout
+
+Lists all available mech weapons in alphabetical order.  Each entry consists of the 
+
+* Name of the weapon
+* Range
+* Damage and type of damage
+* Weapon type
+* Required frame and license level
+* Equipment tags
+* Compendium entry
+
+The tabled view allows you to quickly compare the stats for all available weapons.
+
+The filters in the table and block views allow you to select
+
+* Manufacturer of the weapon
+* Tags on that weapon
+* Weapon type
+* Required mount to use that weapon
+* Attack Type
+* Damage Type
+* Whether it is from a specific content pack
+* The System Point (SP) cost (less than X, equal to X, or greater than X)
+
 ## Mech Systems
+
+Lists all available mech systems in alphabetical order, grouped by manufacturer.  Each entry consists of the 
+
+* Name of the system
+* System Point (SP) cost
+* System type
+* Required frame and license level
+* Equipment Effect
+* Equipment tags
+* Compendium entry
+
+The tabled view allows you to quickly compare the stats for all available systems.
+
+The filters in the table and block views allow you to select
+
+* Manufacturer of the system
+* Tags on that system
+* System type
+* Whether it is from a specific content pack
+* The System Point (SP) cost (less than X, equal to X, or greater than X)
 
 ## Pilot Gear
 
