@@ -24,6 +24,15 @@ Navigate to the URL `chrome://serviceworker-internals` and unregister the Servic
 2. Clear your browser data for compcon.app. 
 3. Reload compcon.app and sign in again, and you should be on the latest version. 
 
+# My Pilot or NPC changes keep reverting!
+The Smart Sync for COMP/CON v2.3.10 is bugged; whenever COMP/CON automatically syncs (e.g., on log in, or when closing the page), it sometimes thinks the cloud is more up-to-date than more recent local changes. Here's the workaround in the meantime:
+
+1. Navigate to the Cloud Account menu ("Connected" button on the main page or the Cloud icon in the top right navbar elsewhere).
+2. Expand either pilots, NPCs, encounters, or missions.
+3. Select all content you wish to save to the cloud (there is a "Select All" button at the top left of the list).
+4. Scroll to the bottom of the list, and click "Overwrite Cloud". This will force local changes for the selected content to save to the cloud.
+5. Repeat steps 2-4 for any other desired categories.
+
 # COMP/CON gives me a long error mentioning “someMutation”; what does this mean?
 Check the amount LCP content you have installed, as well as number of pilots, NPCs, and encounters. You may have run out of local memory on your browser for storing that data. 
 
