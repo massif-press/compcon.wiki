@@ -117,7 +117,11 @@ Lists all of the frames in alphabetical order, grouped by manufacturer.  Each en
 * Available weapon mounts
 * Onboard core systems
 
+![Screen Shot 2022-10-01 at 09 45 24-fullpage](https://user-images.githubusercontent.com/5232936/193425799-e1b6fb88-af0d-47d5-92c4-fe05be47dba0.png)
+
 The tabled view allows you to quickly compare the stats for all available frames.
+
+![Screen Shot 2022-10-01 at 09 46 14-fullpage](https://user-images.githubusercontent.com/5232936/193425813-11c5ab3f-1e3c-4452-aafc-742996e4ea50.png)
 
 The filters in the table and block views allow you to select
 
