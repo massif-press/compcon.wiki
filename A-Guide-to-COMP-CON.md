@@ -15,7 +15,7 @@ This guide covers the web-based version of COMP/CON, located at https://compcon.
   * Creating NPCs (TBC)
   * Creating Encounters (TBC)
   * Running Missions (TBC)
-* Content Manager (TBC)
+* [[Content Manager|A-Guide-to-COMP-CON-=-Content-Manager]]
 
 # Conventions in this Guide
 
