@@ -243,9 +243,21 @@ Hovering your pointer over the purple or blue icons will show additional informa
 
 ## NPC Classes
 
+**IMPORTANT** You must load data via a `.lcp` file in order for any information to show up under NPC Classes.  These files can be obtained by purchasing the LANCER core rulebook.  They may be uploaded under the Content Manager section of COMP/CON.
+
+*NOTE* `.lcp` files for any non-core rulebooks or modules may also be available from that particular content creator.
+
 ## NPC Features
 
+**IMPORTANT** You must load data via a `.lcp` file in order for any information to show up under NPC Classes.  These files can be obtained by purchasing the LANCER core rulebook.  They may be uploaded under the Content Manager section of COMP/CON.
+
+*NOTE* `.lcp` files for any non-core rulebooks or modules may also be available from that particular content creator.
+
 ## NPC Templates
+
+**IMPORTANT** You must load data via a `.lcp` file in order for any information to show up under NPC Classes.  These files can be obtained by purchasing the LANCER core rulebook.  They may be uploaded under the Content Manager section of COMP/CON.
+
+*NOTE* `.lcp` files for any non-core rulebooks or modules may also be available from that particular content creator.
 
 ## Statuses & Conditions
 
