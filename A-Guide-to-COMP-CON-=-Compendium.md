@@ -215,7 +215,7 @@ In this section, the filter has no functionality at this time.
 
 * Sidebar layout
 
-Lists all Pilot Backgrounds.
+Lists all Pilot Backgrounds in alphabetical order.
 
 ![pilot_background](https://user-images.githubusercontent.com/5232936/193427133-029d9d65-3f40-4f72-9116-53ba1556852f.png)
 
@@ -223,11 +223,23 @@ Lists all Pilot Backgrounds.
 
 * Sidebar layout
 
-Lists all Pilot Skill Triggers.
+Lists all Pilot Skill Triggers in alphabetical order.
 
 ![pilot_skill_triggers](https://user-images.githubusercontent.com/5232936/193427579-4408c148-251d-449b-9a78-3a6bc3447d7b.png)
 
 ## Talents
+
+* Sidebar layout
+
+Lists all Pilot Talents in alphabetical order.  Also allows you to show the ranks in each talent in a compact and icon view using the options in the upper right of the screen.
+
+![pilot_talents](https://user-images.githubusercontent.com/5232936/193427821-130177e1-6cd5-4eb3-8c06-5599757137e9.png)
+
+Each item in the full view includes flavor text about the talent, as well as the talent levels and what you gain with each level of the talent.
+
+The compact and icon views give concise information on the game mechanics and effects of the talent.
+
+Hovering your pointer over the purple or blue icons will show additional information about the abilities the talent gives you.
 
 ## NPC Classes
 
