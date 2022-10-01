@@ -173,7 +173,11 @@ Lists all available mech systems in alphabetical order, grouped by manufacturer.
 * Equipment tags
 * Compendium entry
 
+![Screen Shot 2022-10-01 at 09 49 38-fullpage](https://user-images.githubusercontent.com/5232936/193425933-535b8a44-a891-4852-846e-4787c2a41bfc.png)
+
 The tabled view allows you to quickly compare the stats for all available systems.
+
+![Screen Shot 2022-10-01 at 09 49 43-fullpage](https://user-images.githubusercontent.com/5232936/193425939-57a08e71-9bca-416b-a676-36568424a2fe.png)
 
 The filters in the table and block views allow you to select
 
