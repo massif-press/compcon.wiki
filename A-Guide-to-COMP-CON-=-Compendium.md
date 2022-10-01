@@ -213,7 +213,19 @@ In this section, the filter has no functionality at this time.
 
 ## Backgrounds
 
+* Sidebar layout
+
+Lists all Pilot Backgrounds.
+
+![pilot_background](https://user-images.githubusercontent.com/5232936/193427133-029d9d65-3f40-4f72-9116-53ba1556852f.png)
+
 ## Skill Triggers
+
+* Sidebar layout
+
+Lists all Pilot Skill Triggers.
+
+![pilot_skill_triggers](https://user-images.githubusercontent.com/5232936/193427579-4408c148-251d-449b-9a78-3a6bc3447d7b.png)
 
 ## Talents
 
