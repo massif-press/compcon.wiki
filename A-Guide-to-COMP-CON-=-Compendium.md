@@ -144,7 +144,11 @@ Lists all available mech weapons in alphabetical order.  Each entry consists of 
 * Equipment tags
 * Compendium entry
 
+![Screen Shot 2022-10-01 at 09 47 21-fullpage](https://user-images.githubusercontent.com/5232936/193425861-0a56ba55-1fa3-4e18-865b-a41fa95b0e0e.png)
+
 The tabled view allows you to quickly compare the stats for all available weapons.
+
+![Screen Shot 2022-10-01 at 09 47 25-fullpage](https://user-images.githubusercontent.com/5232936/193425868-809e33f0-2c6e-4f6a-a523-1ba569bc52e1.png)
 
 The filters in the table and block views allow you to select
 
