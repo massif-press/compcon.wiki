@@ -213,7 +213,7 @@ In this section, the filter has no functionality at this time.
 
 ## Backgrounds
 
-* Sidebar layout
+* Sidebar Layout
 
 Lists all Pilot Backgrounds in alphabetical order.
 
@@ -221,7 +221,7 @@ Lists all Pilot Backgrounds in alphabetical order.
 
 ## Skill Triggers
 
-* Sidebar layout
+* Sidebar Layout
 
 Lists all Pilot Skill Triggers in alphabetical order.
 
@@ -229,7 +229,7 @@ Lists all Pilot Skill Triggers in alphabetical order.
 
 ## Talents
 
-* Sidebar layout
+* Sidebar Layout
 
 Lists all Pilot Talents in alphabetical order.  Also allows you to show the ranks in each talent in a compact and icon view using the options in the upper right of the screen.
 
@@ -261,9 +261,27 @@ Hovering your pointer over the purple or blue icons will show additional informa
 
 ## Statuses & Conditions
 
+* Sidebar Layout
+
+Lists all status and conditions in alphabetical order, and their effects on a player or NPC.
+
+![status_conditions](https://user-images.githubusercontent.com/5232936/193428278-264dafb6-58ac-4fcb-ac2f-e6f8f94b2573.png)
+
 ## Reserves
 
+* Block Layout
+
+Lists all reserves, grouped by Bonus, Resource, Mech, or Tactical.  Each description tells exactly how that reserve functions.
+
+![Screen Shot 2022-10-01 at 11 06 00-fullpage](https://user-images.githubusercontent.com/5232936/193428345-04b64e73-5ce5-4dac-86d1-ba448dadc9eb.png)
+
 ## Action Economy
+
+* Other Layout
+
+Lists what actions you can take per turn, and a description of all available types of actions with color coding and symbols.  Grouped by mech actions, player actions, and downtime actions.  Clicking on a particular item will give a more thorough description of the game mechanics involved.
+
+![action_economy](https://user-images.githubusercontent.com/5232936/193428409-b53f6c5d-09b9-4562-9db3-f36c64765c46.png)
 
 ## Equipment Tags
 
