@@ -285,6 +285,24 @@ Lists what actions you can take per turn, and a description of all available typ
 
 ## Equipment Tags
 
+* Sidebar Layout
+
+Lists all equipment tags in alphabetical order.
+
+![equipment_tags](https://user-images.githubusercontent.com/5232936/193428492-d69407fd-8da5-4317-bf42-6a5ffb10d250.png)
+
 ## Reference
 
+* Block Layout
+
+Lists the game mechanics for Structure Damage, Overheating, and Down & Out.  This includes what the die roll results mean.
+
+![reference](https://user-images.githubusercontent.com/5232936/193428547-15a302bd-0373-4092-ba31-76af78814fa5.png)
+
 ## Glossary
+
+* Sidebar Layout
+
+An list of various game terms and mechanics in alphabetical order.  Describes how the particular term or mechanic works within the game.
+
+![glossary](https://user-images.githubusercontent.com/5232936/193428567-acea44ab-5e2c-4f58-89c9-b1e142af6209.png)
