@@ -189,6 +189,28 @@ The filters in the table and block views allow you to select
 
 ## Pilot Gear
 
+* Multiview Layout
+
+Lists all available pilot gear, grouped by Armor, Weapons, and Gear.  Each entry consists of the 
+
+* Name of the gear
+* Applicable stats
+  * For Armor: Armor, HP Bonus, E-Defense, Evasion, Speed
+  * For Weapons:  Range, Damage type and amount
+* Equipment Effect, if applicable
+* Equipment Actions, if applicable
+* Equipment Deployables, if applicable
+* Equipment Tags, if applicable
+* Compendium entry
+
+![Screen Shot 2022-10-01 at 10 04 07-fullpage](https://user-images.githubusercontent.com/5232936/193426438-ff14e1c0-2b1d-41a6-825d-5d1613254c1b.png)
+
+The tabled view allows you to quickly compare the stats for Armor, Weapons, or Gear.
+
+![Screen Shot 2022-10-01 at 10 04 18-fullpage](https://user-images.githubusercontent.com/5232936/193426442-6751d152-14f2-4090-b7de-5a4201e26a16.png)
+
+In this section, the filter has no functionality at this time.
+
 ## Backgrounds
 
 ## Skill Triggers
