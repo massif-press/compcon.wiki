@@ -1,4 +1,4 @@
-The Content Manager in COMP/CON allows you to upload `.lcp` files into COMP/CON which will allow you to use additional content beyond the free version of the LANCER core rulebook.
+The Content Manager in COMP/CON allows you to upload Lancer Content Packs, also known as LCP or `.lcp` files, into COMP/CON which will allow you to use additional content beyond the free version of the LANCER core rulebook.
 
 This content can include the official LANCER core rulebook NPC data, or custom content from official or community expansion modules including new frames, weapons, pilot skills, and so forth.  Some of the `.lcp` files are freely available, and others must be purchased to gain access.  Regardless, if you have the `.lcp` file, you can install it into COMP/CON for your use.
 
@@ -8,13 +8,13 @@ This content can include the official LANCER core rulebook NPC data, or custom c
 
 # Table of Contents
 
-* Content Manager Overview
-* Content Packs List
-* Installing Content Packs
-* LCP Directory
+* [Overview](#content-manager-overview)
+* [Content Packs List](#content-packs-list)
+* [Install Content](#install-content)
+* [LCP Directory](#lcp-directory)
 
 
-# Content Manager Overview
+# Overview
 
 To get started, simply click on the `[CONTENT MANGER]` link on the home page:
 
@@ -26,9 +26,9 @@ This will bring up the Content Manager interface:
 
 From here you can select any of the three tabs for Content Packs, Install Content, or the LCP Directory.
 
-#  Content Packs List
+# Content Packs List
 
-This tab will show a table of any actively installed content packs (.LCP files).  Each content pack will show the following in its row:
+This tab will show a table of any actively installed content packs (LCP files).  Each content pack will show the following in its row:
 
 * A carrot toggle which will expand or collapse additional details about the content pack
 * A slider toggle which marks a content pack as active or inactive in COMP/CON
@@ -39,20 +39,44 @@ This tab will show a table of any actively installed content packs (.LCP files).
 
 From here you can enable or disable given content packs by toggling the button underneath the Active column.  You may also remove content packs by clicking on the trash can icon.
 
-**IMPORTANT** Deleting content packs after you have installed them and used content in them to create players or NPC in COMP/CON may cause odd behavior.  Use caution when deleting content packs.
+**IMPORTANT** Deleting content packs after you have installed them and used content in them to create players or NPC in COMP/CON may cause odd or unintended behavior.  Use caution when deleting content packs.
 
+# Install Content
 
-## Installing Content Packs
+This tab allows you to select and upload a `.lcp` file from your computer to the COMP/CON interface.  To install a content pack:
 
-This tab allows you to select and upload a .LCP file from your computer to the COMP/CON interface.  To install a content pack:
-
-1. Click on `[Select an .LCP file]`.
-2. Browse and select an .LCP file from your system.
-3. Once selected, the .LCP file will show with details on the screen.
-4. Press `[INSTALL]` to install the .LCP file to COMP/CON.
+1. Click on `[Select an .lcp file]`.
+2. Browse and select an `.lcp` file from your system.
+3. Once selected, the `.lcp` file will show with details on the screen.  Details may include
+  a. The Name of the LCP
+  b. Version number of the LCP
+  c. Author of the LCP
+  d. An overview of what the LCP contains and will add to COMP/CON
+  e. A small photo associated with the LCP (if present)
+  f. A list of the general content types that the LCP will add to COMP/CON
+  g. A link to a website with additional information about the LCP
+4. Press `[INSTALL]` to install the `.lcp` file to COMP/CON.
 5. Once installed, you will be redirected to the Content Packs tab, which will show the newly installed content pack.
 
 ![installing_an_lcp_file](https://user-images.githubusercontent.com/5232936/200195641-18e424f1-ddcd-429e-93cc-4a9093d15a8d.png)
 
+If at any point you wish to cancel the selected `.lcp` before installing, click the X button next to the `.lcp` filename.
 
-* The LCP Directory
+# The LCP Directory
+
+This tab lists in a table format all of the available official MASSIF LANCER content packs, as well as community submitted LANCER content packs.
+
+![lcp_directory](https://user-images.githubusercontent.com/5232936/200197131-c0515b96-28d4-4df0-83a1-4a45ce04aca1.png)
+
+Each row includes the following details:
+
+* A carrot toggle which will expand or collapse additional details about the content pack
+* A link to where you may download the `.lcp` file(s) for COMP/CON
+* The name of the content pack
+* The author of the content pack
+* The version number of the content pack
+* The associated cost of the content pack
+
+*Note*: Though some content packs are free to download and install, the associated sourcebook or adventure guide may not be free.  Be sure to read the details on the particular content pack's webpage.
+
+Community members who wish to include their content in the directory may read more information [here](https://github.com/massif-press/lancer-data#lancer-community-content-packs).
