@@ -28,7 +28,11 @@ From here you can select any of the three tabs for Content Packs, Install Conten
 
 # Content Packs List
 
-This tab will show a table of any actively installed content packs (LCP files).  Each content pack will show the following in its row:
+This tab will show a table of any actively installed content packs (LCP files).
+
+![content_packs_tab](https://user-images.githubusercontent.com/5232936/200197183-33d7253d-d68a-4174-8982-e6bae1f87bbc.png)
+
+Each content pack will show the following in its row:
 
 * A carrot toggle which will expand or collapse additional details about the content pack
 * A slider toggle which marks a content pack as active or inactive in COMP/CON
@@ -77,6 +81,6 @@ Each row includes the following details:
 * The version number of the content pack
 * The associated cost of the content pack
 
-*Note*: Though some content packs are free to download and install, the associated sourcebook or adventure guide may not be free.  Be sure to read the details on the particular content pack's webpage.
+*NOTE* Though some content packs are free to download and install, the associated sourcebook or adventure guide may not be free.  Be sure to read the details on the particular content pack's webpage.
 
 Community members who wish to include their content in the directory may read more information [here](https://github.com/massif-press/lancer-data#lancer-community-content-packs).
