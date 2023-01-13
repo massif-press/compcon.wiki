@@ -1,5 +1,7 @@
 The Pilot Roster is the primary tool that most players and GMs will use together.  Here you can create pilots and manage them and their skills, talents, equipment, and associated mech frames and loadouts.  You can also manage existing pilots, group them, import pilots, or delete existing pilots.  Pilots can then be set to "active" to allow you an overview of the pilot during gameplay, or shared with your GM for game sessions.
 
+GMs will use the Pilot Roster to manage the players in their game, keep data synchronized between the players and the GM, and help run the game through the Encounter Toolkit.
+
 # Table of Contents
 
 * [Overview](#overview)
@@ -28,9 +30,17 @@ It is important to note that mechs are associated and managed within individual 
 
 The Pilot Roster home page shows all created pilots by assigned groups.  It allows you to display your pilots in a Detailed List, Large Icons, or Small Icons layout.  This view can be toggled using the icons next to the page title.
 
+![pilot_roster_detailed_list](https://user-images.githubusercontent.com/5232936/212240706-fae6feab-2137-444f-8936-f0e5be77caf6.png)
+
 In the Detailed List layout, you will see the image and callsign for your pilot, followed by their name, status, license level (LL), and Hull / Agility / Systems / Engineering (HASE) stats.  This layout also allows you additional options via the gear icon on the right hand side.  See the [Individual Pilot Options](#individual-pilot-options) section below for additional info.
 
+![pilot_roster_large_icons](https://user-images.githubusercontent.com/5232936/212240725-90b85e1b-89f1-415b-877c-a9e5b4f9cf96.png)
+
 In the Large Icons layout, you will see large icons for your pilots with their callsign, image, and license level (LL).  Hovering your mouse over the icon will also display the pilot's name, background, status, Hull / Agility / Systems / Engineering (HASE) stats, and current talents.
+
+![pilot_roster_small_icons](https://user-images.githubusercontent.com/5232936/212240739-2ea37787-244f-4764-8304-02d33611a298.png)
+
+In the Small Icons layout, you will see smaller icons for your pilots with just their callsign and license level (LL).
 
 Clicking `[v EXPAND ALL]` on the upper right of the page will expand all group lists.  Similarly, clicking `[^ COLLAPSE ALL]` will close all group lists.
 
@@ -44,9 +54,9 @@ By default, all newly created pilots are placed in the `"UNGROUPED"` group.
 
 A player can create new arbitrary groups by clicking the `[ADD GROUP]` button.  This will open a small modal window where the new group name can be entered.  You can optionally click on the dice icon to randomly generate a group name.  Once satisfied with the name, click `[ADD GROUP NAME]` to create the group.
 
-*images to go here with info*
+![adding_group](https://user-images.githubusercontent.com/5232936/212240956-fe8ac9cc-3f33-45ab-b6b0-aab8b8418bb3.png)
 
-Pilots are assigned to groups by simply dragging and placing them in their respective groups.  In the same way, pilots can be sorted within groups.
+Pilots are assigned to groups by simply dragging and placing them in their respective groups.  In the same way, pilots can be sorted within groups.  This can be performed in any of the three Pilot Roster views.
 
 Groups can be sorted by clicking and dragging on the group name into any desired sort order. 
 
@@ -62,7 +72,7 @@ Groups can be deleted by clicking on the trash can icon to the right of the grou
 
 From the List View, you can click on the gear icon to the right side of the pilot.  This will open a small drop down menu with the following options.
 
-
+![pilot_options](https://user-images.githubusercontent.com/5232936/212240994-65a0c0f4-67c7-40d8-b5c2-bed53b0ec23d.png)
 
 
 # Creating a Pilot
