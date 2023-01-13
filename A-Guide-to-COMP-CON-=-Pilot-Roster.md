@@ -24,11 +24,11 @@ It is important to note that mechs are associated and managed within individual 
 
 **IMPORTANT** While you do not need to be logged into an account on COMP/CON to use the Pilot Roster, it is *highly recommended* in order to ensure your data is synchronized to COMP/CON cloud storage.  If you do not sign in, all COMP/CON data is only stored locally in the browser you are using to view COMP/CON.  If the browser storage is ever cleared or corrupted, you will lose *all* data in the Pilot Roster that is not stored in the cloud.  Use caution!
 
-**IMPORTANT** Sharing of pilot and mech data with your GM is most easily done if you are signed into an account on COMP/CON, which will allow you to generate a share code for you GM.  You can also alternatively export and share the pilot data files manually, but they will *not* automatically synchronize when changes are made.  This process will be explained later in this guide.
-
 For GMs, the Pilot Roster is used to import the data for all of your players, and keep it synchronized with you inside of COMP/CON.  The Player Roster then is later utilized in the Encounter Toolkit, which automates much of the gameplay flow for encounters, turns, actions, damage, ability cooldowns, and so forth.
 
 By having a synchronized copy of each pilot, you are able to keep your local information up-to-date as players level up their pilots and add new custom mechs.
+
+**IMPORTANT** Sharing of pilot and mech data between players and GM is most easily done if everyone is signed into an account on COMP/CON, which will allow you to generate a share code for you GM.  You can also alternatively export and share the pilot data files manually, but they will *not* automatically synchronize when changes are made.  This process will be explained later in this guide.
 
 ## Pilot Roster Home Page
 
