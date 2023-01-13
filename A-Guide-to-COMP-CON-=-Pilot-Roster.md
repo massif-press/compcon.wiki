@@ -26,6 +26,10 @@ It is important to note that mechs are associated and managed within individual 
 
 **IMPORTANT** Sharing of pilot and mech data with your GM is most easily done if you are signed into an account on COMP/CON, which will allow you to generate a share code for you GM.  You can also alternatively export and share the pilot data files manually, but they will *not* automatically synchronize when changes are made.  This process will be explained later in this guide.
 
+For GMs, the Pilot Roster is used to import the data for all of your players, and keep it synchronized with you inside of COMP/CON.  The Player Roster then is later utilized in the Encounter Toolkit, which automates much of the gameplay flow for encounters, turns, actions, damage, ability cooldowns, and so forth.
+
+By having a synchronized copy of each pilot, you are able to keep your local information up-to-date as players level up their pilots and add new custom mechs.
+
 ## Pilot Roster Home Page
 
 The Pilot Roster home page shows all created pilots by assigned groups.  Clicking `[v EXPAND ALL]` on the upper right of the page will expand all group lists.  Similarly, clicking `[^ COLLAPSE ALL]` will close all group lists.  The layout of the pilots can be changed to a Detailed List, Large Icons, or Small Icons layout.  These layouts can be toggled using the icons next to the page title.
