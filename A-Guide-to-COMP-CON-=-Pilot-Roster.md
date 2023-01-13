@@ -28,21 +28,21 @@ It is important to note that mechs are associated and managed within individual 
 
 ## Pilot Roster Home Page
 
-The Pilot Roster home page shows all created pilots by assigned groups.  It allows you to display your pilots in a Detailed List, Large Icons, or Small Icons layout.  This view can be toggled using the icons next to the page title.
+The Pilot Roster home page shows all created pilots by assigned groups.  Clicking `[v EXPAND ALL]` on the upper right of the page will expand all group lists.  Similarly, clicking `[^ COLLAPSE ALL]` will close all group lists.  The layout of the pilots can be changed to a Detailed List, Large Icons, or Small Icons layout.  These layouts can be toggled using the icons next to the page title.
 
-![pilot_roster_detailed_list](https://user-images.githubusercontent.com/5232936/212240706-fae6feab-2137-444f-8936-f0e5be77caf6.png)
+![pilot_roster_list_icons](https://user-images.githubusercontent.com/5232936/212241366-f5d7bdfb-93ce-4f96-86fe-c7045e27a8f1.png)
 
 In the Detailed List layout, you will see the image and callsign for your pilot, followed by their name, status, license level (LL), and Hull / Agility / Systems / Engineering (HASE) stats.  This layout also allows you additional options via the gear icon on the right hand side.  See the [Individual Pilot Options](#individual-pilot-options) section below for additional info.
 
-![pilot_roster_large_icons](https://user-images.githubusercontent.com/5232936/212240725-90b85e1b-89f1-415b-877c-a9e5b4f9cf96.png)
+![pilot_roster_detailed_list](https://user-images.githubusercontent.com/5232936/212240706-fae6feab-2137-444f-8936-f0e5be77caf6.png)
 
 In the Large Icons layout, you will see large icons for your pilots with their callsign, image, and license level (LL).  Hovering your mouse over the icon will also display the pilot's name, background, status, Hull / Agility / Systems / Engineering (HASE) stats, and current talents.
 
-![pilot_roster_small_icons](https://user-images.githubusercontent.com/5232936/212240739-2ea37787-244f-4764-8304-02d33611a298.png)
+![pilot_roster_large_icons](https://user-images.githubusercontent.com/5232936/212240725-90b85e1b-89f1-415b-877c-a9e5b4f9cf96.png)
 
 In the Small Icons layout, you will see smaller icons for your pilots with just their callsign and license level (LL).
 
-Clicking `[v EXPAND ALL]` on the upper right of the page will expand all group lists.  Similarly, clicking `[^ COLLAPSE ALL]` will close all group lists.
+![pilot_roster_small_icons](https://user-images.githubusercontent.com/5232936/212240739-2ea37787-244f-4764-8304-02d33611a298.png)
 
 # Managing Pilots
 
