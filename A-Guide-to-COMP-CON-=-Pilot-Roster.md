@@ -70,7 +70,7 @@ Group names can always be changed by clicking on the pencil icon to the right of
 
 Groups can be deleted by clicking on the trash can icon to the right of the group name.  All pilots that are in a group when it is deleted will automatically be placed back in the default `"UNGROUPED"` group.
 
-*NOTE* Clicking the delete icon immediately deletes the group with no warning.  Please use caution to avoid deleting groups with a large number of pilots.
+*NOTE* Clicking the delete icon immediately deletes the group with no warning.  Please use caution to avoid accidentally deleting groups!
 
 ## Individual Pilot Options
 
