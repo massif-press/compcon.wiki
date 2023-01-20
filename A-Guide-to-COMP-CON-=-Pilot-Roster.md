@@ -9,6 +9,7 @@ GMs will use the Pilot Roster to manage the players in their game, keep data syn
 * [Managing Pilots](#managing-pilots)
   * [Grouping Pilots](#grouping-pilots)
   * [Individual Pilot Options](#individual-pilot-options)
+  * [Importing Pilots](#importing-pilots)
 * [Creating a Pilot](#creating-a-pilot)
 * The Pilot View
 * Creating a Mech
@@ -74,9 +75,38 @@ Groups can be deleted by clicking on the trash can icon to the right of the grou
 
 ## Individual Pilot Options
 
-From the List View, you can click on the gear icon to the right side of the pilot.  This will open a small drop down menu with the following options.
+From the List View, you can click on the gear icon to the right side of the pilot.  This will open a small drop down menu with the following options:
 
 ![pilot_options](https://user-images.githubusercontent.com/5232936/212240994-65a0c0f4-67c7-40d8-b5c2-bed53b0ec23d.png)
+
+* Print - Formats and presents a ready-to-print character sheet for tabletop gameplay.  Useful if you will be gaming where you will not have access to COMP/CON, or if you just prefer to use character sheets!
+
+By default, the print layout will only include pilot data.  You can also select whether to include mech data on the printout.
+
+<image will go here>
+
+* Clone - Creates a duplicate or flash clone of the selected character.  Duplicating pilots is useful when you have templates or want to generate a new pilot similar to an existing one without having to create the pilot from scratch.  Flash cloning replicates the in-game "flash-cloning" process, and adds a random quirk to the pilot character sheet.  See pp 83-84 of the LANCER Core Rulebook for more information on flash-cloning and quirks.
+
+<image will go here>
+
+* Generate Statblock - Creates a concise plaintext representation of the pilot and mech stats.  This is useful for sharing a shortened version of character data with other people, especially in online forums or chat platforms like Discord.
+
+<image will go here>
+
+* Get Share Code (only available when logged into a COMP/CON cloud account) - Generates a share code that you can send to your GM or other players, which allows them to  import and sync the character into their COMP/CON account.
+
+<image will go here>
+
+* Export Pilot - Allows you to download a pilot's to your computer as a `.JSON` file.  You can also copy the JSON data to your clipboard to paste into another location.  This data can be later imported back into COMP/CON.  Useful for creating backups of your pilots, or sharing the data with others.
+
+<image will go here>
+
+* Delete Pilot - This will completely delete a pilot from your roster.  A confirmation box will appear when performing this action.  Note that deleted pilots are NOT recoverable.
+
+<image will go here>
+
+## Importing Pilots
+
 
 
 # Creating a Pilot
