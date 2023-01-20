@@ -22,7 +22,7 @@ Individual pilot pages contain all relevant game information about the pilot, su
 
 It is important to note that mechs are associated and managed within individual pilots.  You must create a pilot first before you can assign and create mechs for that pilot!
 
-**IMPORTANT** While you do not need to be logged into an account on COMP/CON to use the Pilot Roster, it is *highly recommended* in order to ensure your data is synchronized to COMP/CON cloud storage.  If you do not sign in, all COMP/CON data is only stored locally in the browser you are using to view COMP/CON.  If the browser storage is ever cleared or corrupted, you will lose *all* data in the Pilot Roster that is not stored in the cloud.  Use caution!
+**IMPORTANT** While you do not need to be logged into an account on COMP/CON to use the Pilot Roster, it is *highly recommended* in order to ensure your data is synchronized to COMP/CON cloud storage.  If you do not sign in, all COMP/CON data is only stored locally in the browser you are using to view COMP/CON.  If the browser storage is ever cleared or corrupted, you will lose *all* data in the Pilot Roster that is not stored in the cloud or has not been manually exported and saved.  Use caution!
 
 For GMs, the Pilot Roster is used to import the data for all of your players, and keep it synchronized with you inside of COMP/CON.  The Player Roster then is later utilized in the Encounter Toolkit, which automates much of the gameplay flow for encounters, turns, actions, damage, ability cooldowns, and so forth.
 
