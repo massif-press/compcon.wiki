@@ -13,6 +13,7 @@
   * [Via File Import](#via-file-import)
   * [Roll20 Import?](#roll20-import)
   * [Via Vault Code (Outdated, COMP/CON v2.2)](#via-vault-code-outdated-compcon-v22)
+* [NPC Creation and Encounter Building](#npc-creation-and-encounter-building)
 * [Expansion Content (Manna, Exotics, Eidolons, Bonds)](#expansion-content-manna-exotics-eidolons-bonds)
   * [Is the Long Rim Manna system available in COMP/CON?](#is-the-long-rim-manna-system-available-in-compcon)
   * [Are Eidolons available in COMP/CON?](#are-eidolons-available-in-compcon)
@@ -175,6 +176,11 @@ If you are still using the [old version of COMP/CON (v2.2.38)](https://compcon-o
 7. Verify that the pilot on your GM’s side has a Checked Cloud icon, indicating that the pilot belongs to another user. 
 
 With the Vault system, your GM pulls your pilot’s saved changes from the cloud whenever they sync their COMP/CON app. If there are discrepancies, make sure that you saved your changes to the vault before your GM syncs!
+
+[Back to Table of Contents](#table-of-contents)
+
+# NPC Creation and Encounter Building
+For a video guide on how to use the COMP/CON Encounter Toolkit, please check out [this video](https://www.youtube.com/watch?v=yt2G5sZoEB4). 
 
 [Back to Table of Contents](#table-of-contents)
 
