@@ -114,11 +114,18 @@ Below these options is the generated output, which you can manually copy, or cli
 
 * Export Pilot - Allows you to download a pilot's to your computer as a `.JSON` file.  You can also copy the JSON data to your clipboard to paste into another location.  This data can be later imported back into COMP/CON.  Useful for creating backups of your pilots, or sharing the data with others.
 
-<image will go here>
+![pilot_export_modal](https://user-images.githubusercontent.com/5232936/236646128-ce0e9dc5-466d-4ef4-b1b3-5fa71041cb22.png)
 
-* Delete Pilot - This will completely delete a pilot from your roster.  A confirmation box will appear when performing this action.  Note that deleted pilots are NOT recoverable.
+Clicking `[Export Pilot Data File]` will download a `PILOT_NAME.JSON` file to your computer, which you can then upload later.  If this pilot has a cloud save record, it will retain the connection to the record when imported again.
 
-<image will go here>
+Clicking `[Copy Pilot Data to Clipboard]` will copy the .JSON data to the clipboard to be pasted elsewhere.
+
+* Delete Pilot - This will completely delete a pilot from your roster.  A confirmation box will appear when performing this action.  Click `[Confirm]` to delete the selected pilot.
+
+**IMPORTANT** Deleted pilots and their associated mech data are NOT recoverable!  Make sure you either have a back up or export of a pilot if you do not want to lose data.
+
+![pilot_delete_confirmation](https://user-images.githubusercontent.com/5232936/236646230-0568f4f1-0637-4550-85e7-6f1a2656fa59.png)
+
 
 ## Importing Pilots
 
