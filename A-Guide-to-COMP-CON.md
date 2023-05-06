@@ -10,7 +10,8 @@ This guide covers the web-based version of COMP/CON, located at https://compcon.
 * [[Compendium|A-Guide-to-COMP-CON-=-Compendium]]
 * [[Pilot Roster|A-Guide-to-COMP-CON-=-Pilot-Roster]]
   * [[Creating a Pilot|A-Guide-to-COMP-CON-=-Pilot-Roster-=-Creating-a-Pilot]]
-  * Creating a Mech (TBC)
+  * [[Creating a Mech|A-Guide-to-COMP-CON-=-Pilot-Roster-=-Creating-a-Mech]]
+  * [[Pilot View|A-Guide-to-COMP-CON-=-Pilot-Roster-=-Pilot-View]]
 * Encounter Toolkit (TBC)
   * Creating NPCs (TBC)
   * Creating Encounters (TBC)
