@@ -108,9 +108,20 @@ In the upper left corner will be the following options:
 
 # Creating an Account
 
-To create an account, click on the `[Log In]` button in the lower left hand corner of the start screen.
+To create an account, click on the `[Log In]` button in the lower left hand corner of the start screen.  In the modal window that appears, click `[Create Account]`.
 
-Once there, fill out an email address and password, then click the `[Create Account]` button.
+Once there, fill out an email address and password, then click the `[Create Account]` button.  Enter a valid email address and password of your choosing, then click `[Submit]`.
+
+![cloud_account_creation](https://user-images.githubusercontent.com/5232936/236646752-f29ab5f7-7f8e-4ef0-ad00-b1c8d20e7e1b.png)
+
+A new modal window will appear; enter the code sent to the email address used to create your account into the Verification Code box, then click `[Confirm Verification Code]`.  This will confirm and create your account, after which you may log in.
+
+![account_verification](https://user-images.githubusercontent.com/5232936/236646760-b04e4af3-148b-4e32-94a2-49c48d1be5df.png)
+
+
+## Logging In
+
+To log in, click the `[Log In]` button in the lower left hand corner of the start screen.  In the modal that appears, enter your email address and password, then click `[Sign In]`.
 
 ![Screen Shot 2022-09-05 at 16 22 46-fullpage](https://user-images.githubusercontent.com/5232936/188534015-12458661-5985-407c-9d61-0b23942218e1.png)
 
