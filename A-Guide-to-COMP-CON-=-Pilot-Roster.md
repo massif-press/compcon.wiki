@@ -11,8 +11,8 @@ GMs will use the Pilot Roster to manage the players in their game, keep data syn
   * [Individual Pilot Options](#individual-pilot-options)
   * [Importing Pilots](#importing-pilots)
 * [Creating a Pilot](#creating-a-pilot)
-* [The Pilot View](#the-pilot-view)
 * [Creating a Mech](#creating-a-mech)
+* [The Pilot View](#the-pilot-view)
 
 
 # Overview
@@ -176,9 +176,11 @@ If found, you will then see the Callsign / Name of the pilot to be imported.  Yo
 
 Because the process of creating a new pilot is an involved process, it has been placed in its own page at [[Creating a Pilot|A-Guide-to-COMP-CON-=-Pilot-Roster-=-Creating-a-Pilot]].
 
-# The Pilot View
-
 # Creating a Mech
 
 Because the process of creating a new mech is an involved process, it has been place in its own page at [Creating a Mech].
+
+# The Pilot View
+
+Because the pilot view is fairly complex, it has been placed on its own page at [Pilot View].
 
