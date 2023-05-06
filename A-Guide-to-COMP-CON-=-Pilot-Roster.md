@@ -81,9 +81,18 @@ From the List View, you can click on the gear icon to the right side of the pilo
 
 * Print - Formats and presents a ready-to-print character sheet for tabletop gameplay.  Useful if you will be gaming where you will not have access to COMP/CON, or if you just prefer to use character sheets!
 
-By default, the print layout will only include pilot data.  You can also select whether to include mech data on the printout.
+![pilot_print](https://user-images.githubusercontent.com/5232936/236644553-d2165a91-62f2-4b40-a8c0-2825c7af2b09.png)
 
-<image will go here>
+By default, the print layout will only include pilot data.  You can also select whether to include mech data on the printout using the dropdown select option.  Clicking on `[Print]` will display the print preview for that pilot and mechs if selected.
+
+![pilot_last_print](https://user-images.githubusercontent.com/5232936/236644669-3915ef83-449e-4572-9e92-977a25baafb6.png)
+
+In the lower part of the screen you can `[X Close Preview]` to exit this view, select `[Options]` for arranging the layout (still experimental as of this writing), and lastly `[Print]` the page.
+
+Lastly, there is a `[Print Blank Character Sheets]` button that will generate a blank character sheet with the same options on the preview page.
+
+![pilot_blank_sheet_print](https://user-images.githubusercontent.com/5232936/236644843-cf2e8d8c-c6b4-470b-bab7-29a8e6763afe.png)
+
 
 * Clone - Creates a duplicate or flash clone of the selected character.  Duplicating pilots is useful when you have templates or want to generate a new pilot similar to an existing one without having to create the pilot from scratch.  Flash cloning replicates the in-game "flash-cloning" process, and adds a random quirk to the pilot character sheet.  See pp 83-84 of the LANCER Core Rulebook for more information on flash-cloning and quirks.
 
