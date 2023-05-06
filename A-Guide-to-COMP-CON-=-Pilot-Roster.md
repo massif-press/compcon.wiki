@@ -91,7 +91,7 @@ In the lower part of the screen you can `[X Close Preview]` to exit this view, s
 
 Lastly, there is a `[Print Blank Character Sheets]` button that will generate a blank character sheet with the same options on the preview page.
 
-![pilot_blank_sheet_print](https://user-images.githubusercontent.com/5232936/236644843-cf2e8d8c-c6b4-470b-bab7-29a8e6763afe.png)
+![pilot_blank_sheet_preview](https://user-images.githubusercontent.com/5232936/236644909-2c37e784-b252-4b0c-b5fe-459e3e010635.png)
 
 
 * Clone - Creates a duplicate or flash clone of the selected character.  Duplicating pilots is useful when you have templates or want to generate a new pilot similar to an existing one without having to create the pilot from scratch.  Flash cloning replicates the in-game "flash-cloning" process, and adds a random quirk to the pilot character sheet.  See pp 83-84 of the LANCER Core Rulebook for more information on flash-cloning and quirks.
