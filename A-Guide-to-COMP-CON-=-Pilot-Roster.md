@@ -178,9 +178,9 @@ Because the process of creating a new pilot is an involved process, it has been 
 
 # Creating a Mech
 
-Because the process of creating a new mech is an involved process, it has been place in its own page at [Creating a Mech].
+Because the process of creating a new mech is an involved process, it has been place in its own page at [[Creating a Mech|A-Guide-to-COMP-CON-=-Pilot-Roster-=-Creating-a-Mech]].
 
 # The Pilot View
 
-Because the pilot view is fairly complex, it has been placed on its own page at [Pilot View].
+Because the pilot view is fairly complex, it has been placed on its own page at [[Pilot View|A-Guide-to-COMP-CON-=-Pilot-Roster-=-Pilot-View]].
 
