@@ -79,7 +79,9 @@ From the List View, you can click on the gear icon to the right side of the pilo
 
 ![pilot_options](https://user-images.githubusercontent.com/5232936/212240994-65a0c0f4-67c7-40d8-b5c2-bed53b0ec23d.png)
 
-### Print - Formats and presents a ready-to-print character sheet for tabletop gameplay.  Useful if you will be gaming where you will not have access to COMP/CON, or if you just prefer to use character sheets!
+### Print
+
+Formats and presents a ready-to-print character sheet for tabletop gameplay.  Useful if you will be gaming where you will not have access to COMP/CON, or if you just prefer to use character sheets!
 
 ![pilot_print](https://user-images.githubusercontent.com/5232936/236644553-d2165a91-62f2-4b40-a8c0-2825c7af2b09.png)
 
@@ -93,13 +95,17 @@ Lastly, there is a `[Print Blank Character Sheets]` button that will generate a 
 
 ![pilot_blank_sheet_preview](https://user-images.githubusercontent.com/5232936/236644909-2c37e784-b252-4b0c-b5fe-459e3e010635.png)
 
-### Clone - Creates a duplicate or flash clone of the selected character.  Duplicating pilots is useful when you have templates or want to generate a new pilot similar to an existing one without having to create the pilot from scratch.  Flash cloning replicates the in-game "flash-cloning" process, and adds a random quirk to the pilot character sheet.  See pp 83-84 of the LANCER Core Rulebook for more information on flash-cloning and quirks.
+### Clone
+
+Creates a duplicate or flash clone of the selected character.  Duplicating pilots is useful when you have templates or want to generate a new pilot similar to an existing one without having to create the pilot from scratch.  Flash cloning replicates the in-game "flash-cloning" process, and adds a random quirk to the pilot character sheet.  See pp 83-84 of the LANCER Core Rulebook for more information on flash-cloning and quirks.
 
 ![pilot_duplicate_clone](https://user-images.githubusercontent.com/5232936/236645882-07425b35-411c-4b0e-a143-afc83032416a.png)
 
 Click `[Duplicate Pilot]` to create a duplicate in your roster, or `[Flash Clone Pilot]` to create a flash clone with a random quirk.
 
-### Generate Statblock - Creates a concise plaintext representation of the pilot and/or mech stats and abilities.  This is useful for sharing a shortened version of character data with other people, especially in online forums or chat platforms like Discord.
+### Generate Statblock
+
+Creates a concise plaintext representation of the pilot and/or mech stats and abilities.  This is useful for sharing a shortened version of character data with other people, especially in online forums or chat platforms like Discord.
 
 ![pilot_generate_statblock](https://user-images.githubusercontent.com/5232936/236645978-4c34ffcd-6f07-4a8c-a12b-1be5c5310d4e.png)
 
@@ -107,11 +113,17 @@ In the statblock window, you can select an applicable mech to display stats for.
 
 Below these options is the generated output, which you can manually copy, or click the `[Copy to Clipboard]` button.
 
-### Get Share Code (only available when logged into a COMP/CON cloud account) - Generates a share code that you can send to your GM or other players, which allows them to  import and sync the character into their COMP/CON account.
+### Get Share Code
+
+*NOTE* This option is only available when logged into a COMP/CON cloud account.
+
+Generates a share code that you can send to your GM or other players, which allows them to  import and sync the character into their COMP/CON account.
 
 <image will go here>
 
-### Export Pilot - Allows you to download a pilot's to your computer as a `.JSON` file.  You can also copy the JSON data to your clipboard to paste into another location.  This data can be later imported back into COMP/CON.  Useful for creating backups of your pilots, or sharing the data with others.
+### Export Pilot
+
+Allows you to download a pilot's to your computer as a `.JSON` file.  You can also copy the JSON data to your clipboard to paste into another location.  This data can be later imported back into COMP/CON.  Useful for creating backups of your pilots, or sharing the data with others.
 
 ![pilot_export_modal](https://user-images.githubusercontent.com/5232936/236646128-ce0e9dc5-466d-4ef4-b1b3-5fa71041cb22.png)
 
@@ -119,7 +131,9 @@ Clicking `[Export Pilot Data File]` will download a `PILOT_NAME.JSON` file to yo
 
 Clicking `[Copy Pilot Data to Clipboard]` will copy the .JSON data to the clipboard to be pasted elsewhere.
 
-### Delete Pilot - This will completely delete a pilot from your roster.  A confirmation box will appear when performing this action.  Click `[Confirm]` to delete the selected pilot.
+### Delete Pilot
+
+This will completely delete a pilot from your roster.  A confirmation box will appear when performing this action.  Click `[Confirm]` to delete the selected pilot.
 
 **IMPORTANT** Deleted pilots and their associated mech data are NOT recoverable!  Make sure you either have a back up or export of a pilot if you do not want to lose data.
 
