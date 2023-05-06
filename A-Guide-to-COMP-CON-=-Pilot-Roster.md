@@ -150,7 +150,34 @@ Pilots can be imported from an external `.JSON` file, or via a share code genera
 
 To begin an import, click `[Import Pilot]` at the bottom of the main Pilot Roster page.
 
+### Import from File
+
+In the Import modal window, click on the `Import From File` tab at the top.  Click on the `Select Pilot Data File` box to select a `.JSON` pilot file from your computer.  Once selected, you can finalize the import by clicking `[Import CALLSIGN (PILOT NAME)]`.
+
+![pilot_import_file](https://user-images.githubusercontent.com/5232936/236647239-98225a1a-b1d7-42da-9e61-9904b2d94e43.png)
+
+This will import the pilot into your roster, and automatically place them in the `"UNGROUPED"` group.
+
+*NOTE* Pilots imported in this manner are not connected to their original in any way, and will not receive updates if the original pilot is modified.
+
+### Import from Share Code
+
+In the Import modal window, click on the `Import from Share Code` tab.  Enter the share code into the `Pilot Share Code` box and click `[Search]`.
+
+If found, you will then see the Callsign / Name of the pilot to be imported.  You may import in one of two ways:
+
+* As a copy by clicking `[Import CALLSIGN (PILOT NAME) as a Copy]`; this will copy the pilot to your roster, but will not retain any links to the original pilot record.
+* As a remote resource by clicking `[Import CALLSIGN (PILOT NAME) as a Remote Resource]`; this will link the pilot to the original in COMP/CON, and the pilot will receive any changes or updates made to the original pilot record.
+
+![pilot_import_share_code](https://user-images.githubusercontent.com/5232936/236647599-98c14eae-02fc-4e6d-ad08-0915f0d6b462.png)
+
+*NOTE* If you are importing a pilot from share code that was created from your own account, you will not be able to import it as a remote resource.
+
 # Creating a Pilot
 
 Because the process of creating a new pilot is an involved process, it has been placed in its own page at [[Creating a Pilot|A-Guide-to-COMP-CON-=-Pilot-Roster-=-Creating-a-Pilot]].
+
+# Creating a Mech
+
+Because the process of creating a new mech is an involved process, it has been place in its own page at [Creating a Mech].
 
