@@ -96,11 +96,17 @@ Lastly, there is a `[Print Blank Character Sheets]` button that will generate a 
 
 * Clone - Creates a duplicate or flash clone of the selected character.  Duplicating pilots is useful when you have templates or want to generate a new pilot similar to an existing one without having to create the pilot from scratch.  Flash cloning replicates the in-game "flash-cloning" process, and adds a random quirk to the pilot character sheet.  See pp 83-84 of the LANCER Core Rulebook for more information on flash-cloning and quirks.
 
-<image will go here>
+![pilot_duplicate_clone](https://user-images.githubusercontent.com/5232936/236645882-07425b35-411c-4b0e-a143-afc83032416a.png)
 
-* Generate Statblock - Creates a concise plaintext representation of the pilot and mech stats.  This is useful for sharing a shortened version of character data with other people, especially in online forums or chat platforms like Discord.
+Click `[Duplicate Pilot]` to create a duplicate in your roster, or `[Flash Clone Pilot]` to create a flash clone with a random quirk.
 
-<image will go here>
+* Generate Statblock - Creates a concise plaintext representation of the pilot and/or mech stats and abilities.  This is useful for sharing a shortened version of character data with other people, especially in online forums or chat platforms like Discord.
+
+![pilot_generate_statblock](https://user-images.githubusercontent.com/5232936/236645978-4c34ffcd-6f07-4a8c-a12b-1be5c5310d4e.png)
+
+In the statblock window, you can select an applicable mech to display stats for.  On the `"Generate"` line, you can select `Mech Build`, `Pilot`, or `Full` to display the stats for either or both the selected mech and/or pilot.  The checkbox will generate emoji for the PilotNET Discord in the output.
+
+Below these options is the generated output, which you can manually copy, or click the `[Copy to Clipboard]` button.
 
 * Get Share Code (only available when logged into a COMP/CON cloud account) - Generates a share code that you can send to your GM or other players, which allows them to  import and sync the character into their COMP/CON account.
 
