@@ -72,6 +72,7 @@ Currently, officially published LANCER content includes:
 - [No Room for a Wallflower: Act 1](https://massif-press.itch.io/no-room-for-a-wallflower-act-1)
 - [The Karrakin Trade Baronies](https://massif-press.itch.io/field-guide-the-karrakin-trade-baronies)
 - [Operation Solstice Rain](https://massif-press.itch.io/operation-solstice-rain)
+- [Dustgrave](https://massif-press.itch.io/dustgrave)
 
 Again, check the **Download demo** section for player-facing LCP files.
 
