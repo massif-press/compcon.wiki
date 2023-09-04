@@ -65,4 +65,14 @@ Once you have decided on your 3 talents, scroll down and click the green `[Conti
 
 ## Step 4: Mech Skills
 
+On this page you will spend 2 Mech Skill points into four possible categories.  These skills directly affect your mech's baseline statistics:  Hull, Agility, Systems, and Engineering (also known as `HASE`).
+
+To add points to a skill, click the `[+]` button.  To remove points from a skill, click the `[-]` button.
+
+Once you have spent your two mech skill points, scroll down and click the green `[Continue]` button to move on to the Confirm step.
+
 ## Step 5: Confirm
+
+This step will give you an overview of your pilot, including all skills, talents, and mech skills selected.  If you are missing any part of the wizard, it will present a list of items that you need to finish before you can confirm.
+
+If everything is filled out, then you can click the `[Register New Pilot // [callsign] (pilot name)]` button on the bottom of the screen, which will then finish the wizard and add the Pilot to your roster.
