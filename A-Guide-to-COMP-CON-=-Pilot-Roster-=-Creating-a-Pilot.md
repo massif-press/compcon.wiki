@@ -3,12 +3,12 @@ Creating a pilot in COMP/CON is a straightforward guided process, and allows you
 # Table of Contents
 
 * [Getting Started](#getting-started)
-** [Step 1: Identification](#step-1-identification)
-*** [Optional Character Templates(#optional-character-templates)
-** [Step 2: Skills](#step-2-skills)
-** [Step 3: Talents](#step-3-talents)
-** [Step 4: Mech Skills](#step-4-mech-skills)
-** [Step 5: Confirmation](#step-5-confirmation)
+  * [Step 1: Identification](#step-1-identification)
+    * [Optional Character Templates(#optional-character-templates)
+  * [Step 2: Skills](#step-2-skills)
+  * [Step 3: Talents](#step-3-talents)
+  * [Step 4: Mech Skills](#step-4-mech-skills)
+  * [Step 5: Confirmation](#step-5-confirmation)
 
 
 # Getting Started
