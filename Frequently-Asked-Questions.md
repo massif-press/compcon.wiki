@@ -73,6 +73,7 @@ Currently, officially published LANCER content includes:
 - [The Karrakin Trade Baronies](https://massif-press.itch.io/field-guide-the-karrakin-trade-baronies)
 - [Operation Solstice Rain](https://massif-press.itch.io/operation-solstice-rain)
 - [Dustgrave](https://massif-press.itch.io/dustgrave)
+- [Siren's Song: A Mountain's Remorse](https://massif-press.itch.io/sirens-song)
 
 Again, check the **Download demo** section for player-facing LCP files.
 
