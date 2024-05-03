@@ -6,15 +6,16 @@ You're in the right place! Before anything else, _**please check that your COMP/
 
 Consider whitelisting `compcon.app` in your adblocker or similar browser extensions that affect what content can load on a webpage. If this doesn’t solve your issue, please check the other troubleshooting questions for additional guidance.
 
-# I closed the verification page; how do I verify my account?
+# Where do I enter my COMP/CON verification code?
 
-Follow these steps:
+If you closed the verification box or need to request a new verification code, follow these steps:
 
-1. Open CompCon’s main page
+1. Open CompCon’s main page.
 1. Click “Log In".
 1. Enter the email used to make your COMP/CON account into the email box.
 1. Click “Click here to use a verification code.”
 1. Verify the email on the new dialog box matches the one previously entered.
+1. If you need to request a new code, click "Re-send Verification Code". Check your email and/or spam for a verification code from COMP/CON.
 1. Enter your verification code in the space provided and click “Submit”.
 
 # COMP/CON says my account doesn't exist!
