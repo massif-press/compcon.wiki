@@ -6,7 +6,7 @@ You're in the right place! Before anything else, _**please check that your COMP/
 
 Consider whitelisting `compcon.app` in your adblocker or similar browser extensions that affect what content can load on a webpage. If this doesn’t solve your issue, please check the other troubleshooting questions for additional guidance.
 
-# Where do I enter my COMP/CON verification code?
+# How do I verify my COMP/CON account?
 
 If you closed the verification box or need to request a new verification code, follow these steps:
 
