@@ -1,0 +1,6 @@
+[hra.json](https://github.com/user-attachments/files/16262606/hra.json)
+[hra_core_bonuses.json](https://github.com/user-attachments/files/16262608/hra_core_bonuses.json)
+[antlion 1.4.json](https://github.com/user-attachments/files/16262618/antlion.1.4.json)
+[antlion mods.json](https://github.com/user-attachments/files/16262620/antlion.mods.json)
+[antlion systems.json](https://github.com/user-attachments/files/16262621/antlion.systems.json)
+[antlion weapons.json](https://github.com/user-attachments/files/16262622/antlion.weapons.json)
