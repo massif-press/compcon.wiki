@@ -74,6 +74,8 @@ Currently, officially published LANCER content includes:
 - [Operation Solstice Rain](https://massif-press.itch.io/operation-solstice-rain)
 - [Dustgrave](https://massif-press.itch.io/dustgrave)
 - [Siren's Song: A Mountain's Remorse](https://massif-press.itch.io/sirens-song)
+- [Operation Winter Scar](https://massif-press.itch.io/winter-scar)
+- [Shadow of the Wolf](https://massif-press.itch.io/shadow-of-the-wolf)
 
 Again, check the **Download demo** section for player-facing LCP files.
 
