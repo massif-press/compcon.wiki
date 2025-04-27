@@ -123,11 +123,13 @@ A new modal window will appear; enter the code sent to the email address used to
 
 ![account_verification](https://user-images.githubusercontent.com/5232936/236646760-b04e4af3-148b-4e32-94a2-49c48d1be5df.png)
 
-If you close the modal window and still have your verification code and need to enter it, click on `[Create Account]`.  After entering your email address click on `"Click here to use a verification code."` directly underneath the email address box.
+If you close the modal window and still have your verification code and need to enter it, click on `[Log In]`.  After entering your email address click on `"Click here to use a verification code."` directly underneath the email address box.
 
 ![email_code_1](https://github.com/user-attachments/assets/d93c1aa6-28a5-4534-869f-3934793e9c01)
 
-This will send an email to your registered email address with a verification code.  Check your email, then enter the verification code as prompted and click `[Confirm Verification Code]`.
+You may then enter the verification code as prompted and click `[Confirm Verification Code]`.
+
+If at any point you wish to stop, simply click `[Cancel]`.
 
 *NOTE* Be sure to keep track of the email address you used, as it will be used to recover your account password should you forget it!
 
@@ -136,4 +138,10 @@ This will send an email to your registered email address with a verification cod
 To log in, click the `[Log In]` button in the lower left hand corner of the start screen.  In the modal that appears, enter your email address and password, then click `[Sign In]`.
 
 ![Screen Shot 2022-09-05 at 16 22 46-fullpage](https://user-images.githubusercontent.com/5232936/188534015-12458661-5985-407c-9d61-0b23942218e1.png)
+
+## Cloud Account Options
+
+After logging in, the `[Log In]` button in the lower left will change to `[Connected]`, and a modal window will appear with your account options.
+
+![user_account_options_1](https://github.com/user-attachments/assets/1bdccf04-8253-49ca-925b-50d16cf68cbf)
 
