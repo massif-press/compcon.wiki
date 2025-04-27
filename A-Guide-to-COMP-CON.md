@@ -33,7 +33,7 @@ All link words will be indicated using the `"link name"` nomenclature.
 * [What is COMP/CON](#what-is-compcon)
 * [The home page of COMP/CON](#the-home-page-of-compcon)
 * [Navigating around COMP/CON](#navigating-around-compcon)
-* [Creating an Account](#creating-an-account)
+* [User Accounts](#user-accounts)
 
 # What is COMP/CON
 
@@ -107,7 +107,11 @@ In the upper left corner will be the following options:
 * Home - Returns you to the Home Page of COMP/CON.
 * Bookmark - Takes you to the home page of the section you are currently in.
 
-# Creating an Account
+# User Accounts
+
+An account on COMP/CON is recommended order to save all of your created characters, mechs, and especially for GMs, encounters and missions.  You can log in from anywhere and utilize your saved data!
+
+## Creating an Account
 
 To create an account, click on the `[Log In]` button in the lower left hand corner of the start screen.  In the modal window that appears, click `[Create Account]`.
 
@@ -119,6 +123,13 @@ A new modal window will appear; enter the code sent to the email address used to
 
 ![account_verification](https://user-images.githubusercontent.com/5232936/236646760-b04e4af3-148b-4e32-94a2-49c48d1be5df.png)
 
+If you close the modal window and still have your verification code and need to enter it, click on `[Create Account]`.  After entering your email address click on `"Click here to use a verification code."` directly underneath the email address box.
+
+![email_code_1](https://github.com/user-attachments/assets/d93c1aa6-28a5-4534-869f-3934793e9c01)
+
+This will send an email to your registered email address with a verification code.  Check your email, then enter the verification code as prompted and click `[Confirm Verification Code]`.
+
+*NOTE* Be sure to keep track of the email address you used, as it will be used to recover your account password should you forget it!
 
 ## Logging In
 
@@ -126,4 +137,3 @@ To log in, click the `[Log In]` button in the lower left hand corner of the star
 
 ![Screen Shot 2022-09-05 at 16 22 46-fullpage](https://user-images.githubusercontent.com/5232936/188534015-12458661-5985-407c-9d61-0b23942218e1.png)
 
-*NOTE* Be sure to keep track of the email address you used, as it will be used to recover your account password should you forget it!
