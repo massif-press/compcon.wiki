@@ -83,13 +83,13 @@ On the left side are listed the following sections:
 * `[Compendium]` - A database of the LANCER frames, equipment, and rules.
 * `[Pilot Roster]` - Create and manage pilots and their mechs, print character sheets, and enable active play mode.
 * `[Encounter Toolkit]` - Build and manage NPCs and encounters, and run missions with NPCs and pilots.
-* `[Content Manager]` - Manage and create COMP/CON expansion data; this is where you upload any `.lcp` files you may have.
+* `[Content Manager]` - Manage and create COMP/CON expansion data; this is one place where you may upload any `.lcp` files you may have.
 
 And finally, along the bottom are the following options:
 
-* `[Log In]` - Allows you to log in or create an account for COMP/CON.  This is recommended, as it allows you to save your content to the cloud and access it elsewhere.
+* `[Log In] / [Connected]` - Allows you to log in or create an account for COMP/CON.  This is recommended, as it allows you to save your content to the cloud and access it elsewhere.  If already logged in, the text changes to `Connected` and you can click the button to open your account options.
 * `[Create Data Backup]` - Exports all data that you have created in COMP/CON such as pilots, mechs, encounters, NPCs, and so forth to your computer.  Saves as a `.compcon` file.
-* `[Load Data Backup]` - Allows you to load a previously created `.compcon` backup.
+* `[Load Data Backup]` - Allows you to load a previously created `.compcon` backup., which will overwrite all existing local data.
 * `"Options"` - Allows you to change and update various options in COMP/CON.
 * `"About"` - About the COMP/CON application.
 * `"Credits"` - People who created LANCER, COMP/CON, and lists of other contributors or Patreon members
@@ -108,6 +108,14 @@ In the upper left corner will be the following options:
 * Forward - Navigates forward in your browsing history until you reach the most recently visited page.
 * Home - Returns you to the Home Page of COMP/CON.
 * Bookmark - Takes you to the home page of the section you are currently in.
+
+In the upper right corner the options will change depending on the page being viewed, but the following will always display:
+
+* If logged in, the Cloud Account button `☁` - opens the [Account Options](#account-options) modal window
+* `(?)` Help & FAQ - Opens the Help and FAQ modal window
+* A drop-down menu `⋮` with access to `"Manage Content"`, `"Options"`, `"About"`, `"Credits"`, `"Help"`, and `"Support COMP/CON"`
+
+The `"Manage Content"` option opens the [Content Manager](https://github.com/massif-press/compcon/wiki/A-Guide-to-COMP-CON-%3D-Content-Manager) modal window.  The `"Options"`, `"About"`, `"Credits"`, `"Help"`, and `"Support COMP/CON"` options lead to the same content as the home page footer links of the same name.
 
 # User Accounts
 
@@ -147,7 +155,7 @@ After logging in, the `[Log In]` button in the lower left will change to `[Conne
 
 ![user_account_options_1](https://github.com/user-attachments/assets/1bdccf04-8253-49ca-925b-50d16cf68cbf)
 
-You can close the modal window by clicking the `[X]` in the upper right, and re-open it by clicking the `[Connected]` button in the lower left of the home screen.
+You can close the modal window by clicking the `[X]` in the upper right or the `"Dismiss"` text at the bottom of the scrolled window.  You can re-open it by clicking the `[Connected]` button in the lower left of the home screen, or by clicking the `☁` icon in the upper right when on other pages in COMP/CON.
 
 In the modal window you will have a number of sections with options available.
 
@@ -160,6 +168,8 @@ You may sign out of your COMP/CON account by clicking the yellow `[Sign Out]` bu
 Here you can enter your old password and then enter a new password, then click `"Submit"` to update your password.
 
 ### Account Data and Synchronization
+
+**IMPORTANT** The options in this section can permanently delete or overwrite existing data.  Please be careful with your selections, and create backups first if you are uncertain!
 
 This section lists your COMP/CON User IdentityID which may be requested for troubleshooting issues with your account.  Beneath this it will also show the synchronization status of your COMP/CON account data between the local computer and cloud storage.  Data synchronized may be:
 
@@ -204,13 +214,17 @@ In the table of data you will see the Name, Last Local Update, Last Cloud Update
 
 ![data_sync_options](https://github.com/user-attachments/assets/ca650a5f-ea09-4be4-b491-9b60f3edad35)
 
-Clicking on the checkbox for one or more items in a section will allow you to use the following buttons along the bottom:
+Clicking on the checkbox for one or more items in a section will allow you to use the following buttons along the bottom of this section:
 
 * `[Overwrite Local]`: No matter the state, take the cloud data and overwrite the local copy.
 * `[Overwrite Cloud]`: No matter the state, take the local data and overwrite the cloud copy.
 * `[Sync to Latest]`: Take the data that was most recently updated and use it to overwrite the older data.  So if the local data is most up to date, it will overwrite the cloud copy, and if the cloud data is the most up to date, it will overwrite the local copy.
 
-Along the bottom of the modal window are the following buttons:
+![data_sync_multiple_checked_options](https://github.com/user-attachments/assets/041a4367-b216-4659-ba4a-268a153e0b4e)
 
-* `[Create Backup]`: Creates a backup of all user data and LCP content, including content marked for deletion, to a .compcon file.  Click the `[Generate Backup]` button 
-* `[Load Backup]`: WIP
+Along the bottom of the modal window are the following buttons which allow you to backup, load, or delete data associated with your account:
+
+* `[Create Backup]`: Creates a backup of all user data and LCP content, including content marked for deletion, to a `.compcon` file.  Click the `[Generate Backup]` button to download the backup.
+* `[Load Backup]`: Loads a backup of downloaded data from a `.compcon` file, which will then be used to overwrite ALL local data.  Select the backup you wish to restore, then click `[Confirm]`, and finally `[Overwrite Local Data]`.
+* `[Delete All Local Data]`: Deletes all locally stored data; cloud data is not affected.  To delete local data, click `[Confirm]`, then click `[Delete All Local Data]`.
+* `[Delete All Cloud Data]`: Deletes all cloud data associated with the logged in user; local data is not affected.  To delete cloud data, click `[Confirm]`, then click `[Delete All Local Data]`.
