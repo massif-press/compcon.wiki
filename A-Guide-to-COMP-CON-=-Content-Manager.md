@@ -20,7 +20,11 @@ To get started, simply click on the `[CONTENT MANGER]` link on the home page:
 
 ![content_manager_button](https://user-images.githubusercontent.com/5232936/200195103-a3638ca3-c6c0-4328-8353-b2858711689d.png)
 
-This will bring up the Content Manager interface:
+Or on any other page click on the `...` menu in the upper right, and click on `"Manage Content"`:
+
+![manage_content_menu_option](https://github.com/user-attachments/assets/5de9b4d4-9bfe-419b-a1d9-19ebbba858ce)
+
+This will bring up the Content Manager modal window:
 
 ![content_manager_main_panel](https://user-images.githubusercontent.com/5232936/200195144-369a3d19-62d3-4964-9304-5207d1f809c7.png)
 
