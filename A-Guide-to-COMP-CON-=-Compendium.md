@@ -50,6 +50,7 @@ In the left side of the toolbar are the [navigation links](https://github.com/ma
 In the right side of the tool bar are buttons and links to:
 * The `[Encounter Toolkit]` section of COMP/CON
 * The `[Pilot Roster]` section of COMP/CON
+* If logged in, the Cloud Account button
 * The general `(?)` Help & FAQ
 * A drop-down menu with access to `"Manage Content"`, `"Options"`, `"About"`, `"Credits"`, `"Help"`, and `"Support COMP/CON"`
 
