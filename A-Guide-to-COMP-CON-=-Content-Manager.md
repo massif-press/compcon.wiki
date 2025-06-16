@@ -20,7 +20,7 @@ To get started, simply click on the `[CONTENT MANGER]` link on the home page:
 
 ![content_manager_button](https://user-images.githubusercontent.com/5232936/200195103-a3638ca3-c6c0-4328-8353-b2858711689d.png)
 
-Or on any other page click on the `...` menu in the upper right, and click on `"Manage Content"`:
+Or on any other page click on the `⋮` menu in the upper right, and click on `"Manage Content"`:
 
 ![manage_content_menu_option](https://github.com/user-attachments/assets/5de9b4d4-9bfe-419b-a1d9-19ebbba858ce)
 
