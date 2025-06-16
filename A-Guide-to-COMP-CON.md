@@ -98,11 +98,11 @@ And finally, along the bottom are the following options:
 
 # Navigating around COMP/CON
 
-When you enter any of the three major sections of COMP/CON (Compendium, Pilot Roster, and Encounter Toolkit), the main screen will change and the top menu bar will have a different navigation available.
-
-![menu](https://user-images.githubusercontent.com/5232936/189501963-28aae44f-6431-44bb-89da-0fcc104d1f76.jpg)
+When you enter any of the three major sections of COMP/CON (Compendium, Pilot Roster, and Encounter Toolkit), the main screen will change and the top menu bar will have different navigation options available.
 
 In the upper left corner will be the following options:
+
+![menu](https://user-images.githubusercontent.com/5232936/189501963-28aae44f-6431-44bb-89da-0fcc104d1f76.jpg)
 
 * Backward - Navigates back in your browsing history.  Will eventually return you to the Home Page.
 * Forward - Navigates forward in your browsing history until you reach the most recently visited page.
@@ -110,6 +110,8 @@ In the upper left corner will be the following options:
 * Bookmark - Takes you to the home page of the section you are currently in.
 
 In the upper right corner the options will change depending on the page being viewed, but the following will always display:
+
+![manage_content_menu_option](https://github.com/user-attachments/assets/5de9b4d4-9bfe-419b-a1d9-19ebbba858ce)
 
 * If logged in, the Cloud Account button `☁` - opens the [Account Options](#account-options) modal window
 * `(?)` Help & FAQ - Opens the Help and FAQ modal window
