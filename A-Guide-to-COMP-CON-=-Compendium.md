@@ -45,14 +45,11 @@ The Compendium home page is pictured here:
 
 It consists of the main toolbar across the top.
 
-In the left side of the toolbar are the [navigation links](https://github.com/massif-press/compcon/wiki/A-Guide-to-COMP-CON#navigating-around-compcon)
+In the left side and far right side of the toolbar are the [navigation links](https://github.com/massif-press/compcon/wiki/A-Guide-to-COMP-CON#navigating-around-compcon)
 
-In the right side of the tool bar are buttons and links to:
+In addition, the right side of the tool bar has button links to:
 * The `[Encounter Toolkit]` section of COMP/CON
 * The `[Pilot Roster]` section of COMP/CON
-* If logged in, the Cloud Account button
-* The general `(?)` Help & FAQ
-* A drop-down menu with access to `"Manage Content"`, `"Options"`, `"About"`, `"Credits"`, `"Help"`, and `"Support COMP/CON"`
 
 Beneath this is the search bar, where you can type in a search term to look for content within the Compendium.
 
