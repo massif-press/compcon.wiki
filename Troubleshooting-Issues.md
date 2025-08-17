@@ -74,6 +74,18 @@ After updating to a new LCP, some pilots may be flagged for using an old version
 
 This is typically caused by clearing your cache or cookies, or running COMP/CON inside a private/incognito window. It can also be caused by privacy extensions in your browser, or disk cleaning utilities like CCleaner. There is really nothing we can do about this - COMP/CON stores its data in your browser's local storage, and if it gets wiped there is no backup unless you made one (see below).  If you have a Cloud account and are currently logged out, you can retrieve a copy of your Cloud data by logging back in and performing a **Smart Sync**.  Alternatively, if you use COMP/CON on different browsers (e.g. mobile and desktop), you may be able to create a local or Cloud backup using data from one of your other browsers.
 
+### I can't log into COMP/CON, the pilot roster/licenses page is all blank, and/or there's a red error saying "user.GetView is not a function"
+
+Unfortunately, your COMP/CON local data is corrupted in some way. There's multiple potential reasons why this can occur, but the exact causes are unknown. To fix this error, you will need to wipe all of your locally stored data and re-sync from the cloud. To wipe the local data, you will need to clear your site cache for COMP/CON. On Firefox, this can be accomplished by right clicking on the site in your history and selecting "Forget About This Site". On Chrome, you can view and clear site cached data at `chrome://settings/content/all`. 
+
+Clearing your cache like this will log you out and wipe all stored data. This will *permanently* delete any data you had not previously backed up or synced to the cloud. Try to cloud sync your stored pilots/etc. regularly, so that even if this happens it's not the end of the world.
+
+Some things that _may_ cause this error:
+- Having multiple open/active tabs of COMP/CON - COMP/CON can get confused if you make edits to a pilot in one browser tab, but also are making changes to the same pilot/another pilot in a different tab. Try to only have one tab of COMP/CON open at once, or at least only one that's making any changes to any pilots, NPCs, installed LCPs, etc.
+- Installing and uninstalling LCPs repeatedly - some people have reported this happens after they've recently added or removed LCPs, despite those LCPs individually not being problems
+
+
+
 ### Can I make a local backup of my data?
 
 You can save a local backup of all of your COMP/CON data by clicking **CREATE DATA BACKUP** on the main page.  This will download a `.compcon` file, which is a snapshot of everything you have in COMP/CON, including settings and installed LCPs. Clicking **LOAD DATA BACKUP** on the main page will let you upload a `.compcon` file and _completely overwrite_ your COMP/CON data with the contents of the file.
