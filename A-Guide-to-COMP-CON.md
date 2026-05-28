@@ -1,5 +1,7 @@
 **This guide is a work-in-progress, and is not yet complete**
 
+**THIS GUIDE IS ONLY APPLICABLE TO COMP/CON 2.X; IT DOES NOT APPLY TO COMP/CON 3.X**
+
 This guide serves as an overview of the features within COMP/CON, and how to use COMP/CON to play and run the LANCER tabletop RPG.  It is intended to be useful to both players and GMs.
 
 This guide covers the web-based version of COMP/CON, located at https://compcon.app/.  There may be differences in the desktop version that are not noted in this guide.
